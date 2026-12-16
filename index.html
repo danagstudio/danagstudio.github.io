@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;900&family=Sacramento&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#022452;--navy2:#011631;--gold:#FFC107;--goldd:#E3A600;--ink:#022452;--soft:#5b6680;--bg:#f4f6fa;--ng:linear-gradient(135deg,#032F65 0%,#022452 45%,#011631 80%,#010F21 100%)}
+:root{--navy:#022452;--navy2:#011631;--gold:#FFC107;--goldd:#E3A600;--ink:#022452;--soft:#5b6680;--bg:#f4f6fa;--ng:linear-gradient(135deg,#022452 0%,#011631 55%,#010F21 100%)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
 body{font-family:Montserrat,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
@@ -85,6 +85,23 @@ footer{padding:36px 0;text-align:center;font-size:13px;color:rgba(255,255,255,.6
 #lb{position:fixed;inset:0;background:rgba(1,15,33,.92);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:4vh 4vw}
 #lb.on{display:flex}#lb img{max-height:92vh;max-width:92vw;border-radius:12px}
 .grain{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.06;background-image:url(img/grain.png);background-size:256px;mix-blend-mode:multiply}
+
+/* dark theme */
+body{background:#010B18;color:#fff}
+section:not(.n){background:#010B18;color:#fff}
+section:not(.n) h2,section:not(.n) h2 small{color:#fff}
+.kick{color:var(--gold)}
+.lead,.about p{color:rgba(255,255,255,.72)}
+.script{color:var(--gold)}
+.photo{background:linear-gradient(180deg,#022452,#010F21);border-color:var(--gold)}
+.tabs button{border-color:rgba(255,255,255,.35);color:#fff}
+.tabs button.on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.gal img{background:#022452;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.cbox a{background:#022452;color:#fff;box-shadow:0 14px 30px rgba(0,0,0,.4);border:1px solid rgba(255,193,7,.25)}
+.cbox small{color:var(--gold)}
+.btn.o{color:#fff}
+.grain{mix-blend-mode:screen;opacity:.05}
+footer{background:#010B18}
 </style></head><body>
 <div class="grain"></div>
 <nav id="nav"><div class="wrap"><a href="#top"><img src="img/logo-navy.svg" alt="DANAG STUDIO"></a>
