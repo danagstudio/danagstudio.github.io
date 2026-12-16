@@ -24,6 +24,15 @@ ss-178.jpg, product
 my-specials-img.jpg, product
 
 # FLYERS & CAMPAIGNS
+my-columbus.jpg, flyers
+cc-masters.jpg, flyers
+ay-delivery.jpg, flyers
+ss-blackfriday.jpg, flyers
+cc-newmonth.jpg, flyers
+ay-missayiko.jpg, flyers
+ss-school.jpg, flyers
+cc-abroad.jpg, flyers
+cc-cleaners.jpg, flyers
 my-beast-nj.jpg, flyers
 my-dallas.jpg, flyers
 my-xmas.jpg, flyers
@@ -42,6 +51,8 @@ fl-priscilla.jpg, flyers
 fl-wealth.jpg, flyers
 
 # FASHION
+af-portrait.jpg, fashion
+af-fullshot.jpg, fashion
 tf-gmg-red.jpg, fashion
 tf-barrel-front.jpg, fashion
 tf-faces-portrait.jpg, fashion
