@@ -71,16 +71,18 @@ nav .links a:hover{color:#fff;background:rgba(255,255,255,.06)}
 @keyframes up{to{transform:none}}
 .hero .lead{color:var(--mut);font-size:clamp(17px,1.5vw,20px);max-width:540px;margin-top:26px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:54px;padding:22px 8px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1.5fr;margin-top:54px;padding:22px 8px}
 .stats div{padding:0 18px;border-left:1px solid var(--line)}.stats div:first-child{border:0}
 .stats b{display:block;font-family:"Space Grotesk";font-size:22px;white-space:nowrap;font-weight:700}
 .stats span{font-size:13px;color:var(--mut)}
-.visual{position:relative;justify-self:end;width:min(430px,100%);aspect-ratio:4/5}
+.visual{position:relative;justify-self:center;width:min(420px,100%);aspect-ratio:4/5;margin-right:40px}
 .visual .ring{position:absolute;inset:6% -7% -6% 7%;border:2px solid var(--gold);border-radius:30px}
 .visual .me{position:relative;width:100%;height:100%;object-fit:cover;border-radius:30px;box-shadow:0 40px 80px rgba(0,0,0,.55)}
 .float{position:absolute;width:42%;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.12);animation:bob 7s ease-in-out infinite}
-.float.f1{left:-22%;bottom:9%;animation-delay:-2s}.float.f2{right:-14%;top:-6%;width:34%;animation-duration:8s}
+.float.f1{left:-22%;bottom:9%;animation-delay:-2s}.float.f2{right:-9%;top:-6%;width:34%;animation-duration:8s}
 @keyframes bob{50%{transform:translateY(-14px)}}
+.namepill{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:rgba(5,10,20,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);font-family:"Space Grotesk";font-weight:600;font-size:16px;box-shadow:0 16px 40px rgba(0,0,0,.5);z-index:3}
+.namepill i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(255,193,7,.15)}
 /* marquee */
 .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden;position:relative;z-index:2;background:rgba(255,255,255,.015)}
 .marquee .track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite}
@@ -114,6 +116,11 @@ nav .links a:hover{color:#fff;background:rgba(255,255,255,.06)}
 .mason figure:hover img{transform:scale(1.05)}
 .mason figcaption{font-size:13.5px;color:var(--mut);margin-top:10px;line-height:1.45;transition:color .3s}
 .mason figure:hover figcaption{color:#fff}
+.split2{display:grid;gap:28px;margin-top:24px}
+.split2 .mason{margin-top:14px}
+.kind{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk";font-weight:600;font-size:15px;letter-spacing:.04em;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid var(--line)}
+.kind span{font-size:12px;color:var(--gold);border:1px solid rgba(255,193,7,.35);border-radius:999px;padding:2px 9px}
+@media(max-width:1020px){.split2{grid-template-columns:1fr!important;gap:34px}}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
 .step{padding:30px 26px}
@@ -155,7 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 }
 @media(max-width:640px){
  section{padding:90px 0}.hero{padding:120px 0 60px}nav .wrap{height:70px}nav img{height:30px}nav .btn{display:none}
- .stats{grid-template-columns:1fr 1fr;gap:18px 0}.stats div:nth-child(3){border:0}
+ .stats{grid-template-columns:1fr 1fr;gap:18px 0}.stats div:nth-child(3){border:0;grid-column:1/-1}
  .svcs,.steps,.reach,.socs{grid-template-columns:1fr}
  .mason,.mason .col{gap:12px}.mason figcaption{font-size:12px}.mason .fr{border-radius:14px}
  .pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-5vw;margin-right:-5vw;padding:12px 5vw}.pills::-webkit-scrollbar{display:none}
@@ -177,9 +184,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <h1><span class="ln"><span>Design that</span></span><span class="ln"><span><span class="grad">wears the crown</span><i class="dot w"></i></span></span></h1>
 <p class="lead" data-r style="--d:.25s">DANAG STUDIO designs flyers, product visuals, social media and websites for brands in luxury fragrance, fashion and beyond.</p>
 <div class="cta" data-r style="--d:.35s"><a class="btn g" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="https://wa.me/233503320548">Chat on WhatsApp</a></div>
-<div class="stats glass" data-r style="--d:.45s"><div><b data-count id="cWorks">0</b><span>Approved designs</span></div><div><b data-count id="cBrands">0</b><span>Brands served</span></div><div><b>Ghana · USA</b><span>Campaign reach</span></div><div><b>Print · Web</b><span>Files for every format</span></div></div>
+<div class="stats glass" data-r style="--d:.45s"><div><b data-to="1000" data-fmt="k">0</b><span>Completed designs</span></div><div><b data-to="30">0</b><span>Clients worked with</span></div><div><b data-to="5" data-plain="1">0</b><span>Countries: Ghana, Nigeria, USA, Canada, France</span></div></div>
 </div>
-<div class="visual" data-r style="--d:.2s"><div class="ring"></div><img class="me" src="img/danag.jpg" alt="Danag, founder of DANAG STUDIO"><img class="float f1" src="img/my-259.jpg" alt=""><img class="float f2" src="img/ss-1028b.jpg" alt=""></div>
+<div class="visual" data-r style="--d:.2s"><div class="ring"></div><img class="me" src="img/danag.jpg" alt="Prince Daniel Agunbiade, Danag, founder of DANAG STUDIO"><div class="namepill"><i></i>Prince Daniel Agunbiade - Danag</div><img class="float f1" src="img/my-259.jpg" alt=""><img class="float f2" src="img/ss-1028b.jpg" alt=""></div>
 </div></section>
 <div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
 
@@ -244,12 +251,13 @@ const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
 const watch=root=>root.querySelectorAll('[data-r]:not(.in)').forEach(el=>io.observe(el));
 watch(document);
-function count(el,to){const t0=performance.now(),d=1600;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e)+(k===1&&el.dataset.plus?'+':'');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function count(el){const to=+el.dataset.to,t0=performance.now(),d=1800;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3),v=Math.round(to*e);el.textContent=el.dataset.fmt==='k'?(k===1?'1k+':v):(v+(el.dataset.plain?'':'+'));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const stO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);stO.unobserve(e.target)}}));document.querySelectorAll('[data-to]').forEach(b=>stO.observe(b));
 fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  const W=t.split('\n').map(l=>l.trim()).filter(l=>l&&l[0]!=='#').map(l=>l.split('|').map(x=>x.trim())).filter(p=>p.length>=3);
  const C=[...new Set(W.map(w=>w[1]))],n=String(C.length).padStart(2,'0'),nm=c=>c.replace(' (Concept)','');
  document.getElementById('pills').innerHTML=C.map(c=>`<a href="#${slug(c)}">${esc(nm(c))}</a>`).join('');
- const names=C.map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
+ const names=C.filter(c=>c!=='More brands').map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
  const blocks=[];C.forEach((c,i)=>{const ws=W.filter(w=>w[1]===c),small=ws.length<=3,last=blocks[blocks.length-1];if(small&&last&&last.small&&last.items.length===1)last.items.push([c,i,ws]);else blocks.push({small,items:[[c,i,ws]]})});
  const fig=(w,q)=>{const r=parseFloat(w[3])||1.25;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
  const mason=(ws,n)=>{n=Math.min(n,ws.length);const cols=Array.from({length:n},()=>({h:0,f:[]}));ws.forEach((w,q)=>{const c=cols.reduce((a,b)=>b.h<a.h-.05?b:a);c.f.push(fig(w,q));c.h+=(parseFloat(w[3])||1.25)+.18});return `<div class="mason">${cols.map(c=>`<div class="col">${c.f.join('')}</div>`).join('')}</div>`};
@@ -257,12 +265,10 @@ fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  const pick=(k,f)=>{if(f<4)return f;for(const c of [4,3,5])if(k%c===0)return c;return 4};
  let lastBp='';
  const render=()=>{const w=innerWidth,bp=w<=640?'m':w<=1020?'t':'d';if(bp===lastBp)return;lastBp=bp;const full=bp==='d'?4:bp==='t'?3:2,half=2;
-  document.getElementById('clients').innerHTML=blocks.map(B=>B.items.length>1?`<div class="pair">${B.items.map(([c,i,ws])=>`<div class="client" id="${slug(c)}">${head(c,i)}${mason(ws,half)}</div>`).join('')}</div>`:B.items.map(([c,i,ws])=>`<div class="client" id="${slug(c)}">${head(c,i)}${mason(ws,B.small?Math.min(ws.length,full):pick(ws.length,full))}</div>`).join('')).join('');
+  document.getElementById('clients').innerHTML=blocks.map(B=>B.items.length>1?`<div class="pair">${B.items.map(([c,i,ws])=>`<div class="client" id="${slug(c)}">${head(c,i)}${mason(ws,half)}</div>`).join('')}</div>`:B.items.map(([c,i,ws])=>{const D=ws.filter(w=>w[4]!=='visual'),V=ws.filter(w=>w[4]==='visual');let dc=2,vc=2;if(bp==='d'){const T=5;dc=Math.min(T-1,Math.max(1,Math.round(T*D.length/(D.length+V.length))));vc=T-dc}else if(bp==='t'){dc=vc=3}const body=(!B.small&&D.length&&V.length)?`<div class="split2" style="grid-template-columns:${dc}fr ${vc}fr"><div><div class="kind">Flyers &amp; designs <span>${D.length}</span></div>${mason(D,dc)}</div><div><div class="kind">Visuals <span>${V.length}</span></div>${mason(V,vc)}</div></div>`:mason(ws,B.small?Math.min(ws.length,full):pick(ws.length,full));return `<div class="client" id="${slug(c)}">${head(c,i)}${body}</div>`}).join('')).join('');
   watch(document.getElementById('clients'));if(window.__sec)window.__sec()};
  render();addEventListener('resize',render);
 
- const cw=document.getElementById('cWorks'),cb=document.getElementById('cBrands');cw.dataset.plus=1;
- const so=new IntersectionObserver(es=>{if(es[0].isIntersecting){count(cw,Math.floor(W.length/5)*5);cb.dataset.plus=1;count(cb,15);so.disconnect()}});so.observe(cw);
  const pl=[...document.querySelectorAll('#pills a')];
  addEventListener('scroll',()=>{let k=-1;C.forEach((c,i)=>{const s=document.getElementById(slug(c));if(s&&s.getBoundingClientRect().top<220)k=i});pl.forEach((a,i)=>a.classList.toggle('on',i===k))},{passive:true});
 });

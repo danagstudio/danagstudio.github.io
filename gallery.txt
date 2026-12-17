@@ -1,85 +1,85 @@
 # DANAG STUDIO portfolio list
 #
-# One line per image:   file name | client | one-line description | height ÷ width
+# One line per image:   file name | client | one-line description | height ÷ width | design or visual
 # Works show grouped by client, in the order written here.
 # The file name must match the file in the img folder exactly.
 # Lines starting with # are notes and are ignored.
 
-my-279.jpg | Maison Yusif | Gloved reveal of a signature bottle | 1.241
-my-274.jpg | Maison Yusif | Exclyusif in hand, evening campaign | 1.241
-my-259.jpg | Maison Yusif | Exclyusif on glass, launch visual | 1.250
-my-columbus.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.250
-my-280.jpg | Maison Yusif | Gloved close-up of the label | 1.241
-my-276.jpg | Maison Yusif | Desert campaign shot in white | 1.241
-my-271.jpg | Maison Yusif | Bottle on the writing desk | 1.241
-my-exclyusif.jpg | Maison Yusif | Exclyusif product launch flyer | 1.321
-my-265.jpg | Maison Yusif | City view still life | 1.250
-my-264.jpg | Maison Yusif | Candlelit dinner still life | 1.250
-my-263.jpg | Maison Yusif | Fountain of Youth on still water | 1.250
-my-beast-nj.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250
-my-260.jpg | Maison Yusif | The Beast lifted from its arch | 1.250
-my-262.jpg | Maison Yusif | Golden cap in soft light | 1.250
-my-253.jpg | Maison Yusif | The Beast on a plinth | 1.241
-my-245b.jpg | Maison Yusif | Leather to Excellence with the stallion | 1.241
-my-238.jpg | Maison Yusif | Fragrance moment in red light | 1.250
-my-223.jpg | Maison Yusif | Discovery set packaging | 1.241
-my-228.jpg | Maison Yusif | Discovery set in hand | 1.241
-my-dallas.jpg | Maison Yusif | Dallas Fragrance Experience exhibitor flyer | 1.250
-my-fragcon.jpg | Maison Yusif | FragCon Houston exhibitor flyer | 1.000
-my-paris.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261
-my-tamale.jpg | Maison Yusif | Tamale store opening announcement | 1.250
-my-100k.jpg | Maison Yusif | 100K followers thank-you post | 1.250
+my-279.jpg | Maison Yusif | Gloved reveal of a signature bottle | 1.241 | visual
+my-274.jpg | Maison Yusif | Exclyusif in hand, evening campaign | 1.241 | visual
+my-259.jpg | Maison Yusif | Exclyusif on glass, launch visual | 1.250 | visual
+my-columbus.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.250 | design
+my-280.jpg | Maison Yusif | Gloved close-up of the bottle | 1.241 | visual
+my-276.jpg | Maison Yusif | Desert campaign shot in white | 1.241 | visual
+my-271.jpg | Maison Yusif | Bottle on the writing desk | 1.241 | visual
+my-exclyusif.jpg | Maison Yusif | Exclyusif product launch flyer | 1.321 | design
+my-265.jpg | Maison Yusif | City view still life | 1.250 | visual
+my-264.jpg | Maison Yusif | Candlelit dinner still life | 1.250 | visual
+my-263.jpg | Maison Yusif | Fountain of Youth on still water | 1.250 | visual
+my-beast-nj.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250 | design
+my-260.jpg | Maison Yusif | The Beast lifted from its arch | 1.250 | visual
+my-262.jpg | Maison Yusif | Golden cap in soft light | 1.250 | visual
+my-253.jpg | Maison Yusif | The Beast on a plinth | 1.241 | visual
+my-245b.jpg | Maison Yusif | Leather to Excellence with the stallion | 1.241 | visual
+my-238.jpg | Maison Yusif | Fragrance moment in red light | 1.250 | visual
+my-223.jpg | Maison Yusif | Discovery set packaging | 1.241 | visual
+my-228.jpg | Maison Yusif | Discovery set in hand | 1.241 | visual
+my-dallas.jpg | Maison Yusif | Dallas Fragrance Experience exhibitor flyer | 1.250 | design
+my-fragcon.jpg | Maison Yusif | FragCon Houston exhibitor flyer | 1.000 | design
+my-paris.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
+my-tamale.jpg | Maison Yusif | Tamale store opening announcement | 1.250 | design
+my-100k.jpg | Maison Yusif | 100K followers thank-you post | 1.250 | design
 
-ss-1028b.jpg | Scents & Spice | Woody Oud in warm light | 1.241
-ss-1028c.jpg | Scents & Spice | Beach campaign with Amber King | 1.241
-ss-stayahead.jpg | Scents & Spice | Instagram follow offer flyer | 1.333
-ss-1028a.jpg | Scents & Spice | Bottle resting in the sand | 1.241
-ss-1118a.jpg | Scents & Spice | Endless Breeze product shot | 1.241
-ss-save5.jpg | Scents & Spice | Save 5% twice website offer | 1.632
-ss-1028d.jpg | Scents & Spice | Amber King on the dunes | 1.241
-ss-1118b.jpg | Scents & Spice | Shoreline portrait with the bottle | 1.341
-ss-novmonth.jpg | Scents & Spice | Happy New Month post for November | 1.000
-ss-084.jpg | Scents & Spice | Tailored model holding the signature bottle | 1.242
-ss-blackfriday.jpg | Scents & Spice | Black Friday sale flyer | 1.250
-ss-086.jpg | Scents & Spice | Editorial portrait in a red coat | 1.242
-ss-school2.jpg | Scents & Spice | Back to school offer, men's edition | 1.251
-ss-080.jpg | Scents & Spice | Enchantress beauty close-up | 1.242
-ss-restock.jpg | Scents & Spice | Back in stock flyer for customer favourites | 1.250
-fl-ss-open.jpg | Scents & Spice | Kumasi store opening announcement | 1.252
+ss-1028b.jpg | Scents & Spice | Woody Oud in warm light | 1.241 | visual
+ss-1028c.jpg | Scents & Spice | Beach campaign with Amber King | 1.241 | visual
+ss-stayahead.jpg | Scents & Spice | Instagram follow offer flyer | 1.333 | design
+ss-1028a.jpg | Scents & Spice | Bottle resting in the sand | 1.241 | visual
+ss-1118a.jpg | Scents & Spice | Endless Breeze product shot | 1.241 | visual
+ss-save5.jpg | Scents & Spice | Save 5% twice website offer | 1.632 | design
+ss-1028d.jpg | Scents & Spice | Amber King on the dunes | 1.241 | visual
+ss-1118b.jpg | Scents & Spice | Shoreline portrait with the bottle | 1.341 | visual
+ss-novmonth.jpg | Scents & Spice | Happy New Month post for November | 1.000 | design
+ss-084.jpg | Scents & Spice | Tailored model holding the signature bottle | 1.242 | visual
+ss-blackfriday.jpg | Scents & Spice | Black Friday sale flyer | 1.250 | design
+ss-086.jpg | Scents & Spice | Editorial portrait in a red coat | 1.242 | visual
+ss-school2.jpg | Scents & Spice | Back to school offer, men's edition | 1.251 | design
+ss-080.jpg | Scents & Spice | Enchantress beauty close-up | 1.242 | visual
+ss-restock.jpg | Scents & Spice | Back in stock flyer for customer favourites | 1.250 | design
+fl-ss-open.jpg | Scents & Spice | Kumasi store opening announcement | 1.252 | design
 
-cc-masters.jpg | CARL-C | Master's in Education in Canada flyer | 1.250
-cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250
-cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai | 1.250
-cc-newmonth.jpg | CARL-C | Happy New Month post for December | 1.250
+cc-masters.jpg | CARL-C | Master's in Education in Canada flyer | 1.250 | design
+cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250 | design
+cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai | 1.250 | design
+cc-newmonth.jpg | CARL-C | Happy New Month post for December | 1.250 | design
 
-tf-gmg-red.jpg | Treadfix | Campaign look at Independence Arch | 1.250
-tf-arch.jpg | Treadfix | Kente pocket shirt at Black Star Gate | 0.987
-tf-barrel-front.jpg | Treadfix | Denim set at the Nkrumah Memorial Park | 1.250
-tf-faces-portrait.jpg | Treadfix | Face print shirt by the castle walls | 1.250
-tf-castle.jpg | Treadfix | Face print shirt, close portrait | 0.933
-tf-wig-navy.jpg | Treadfix | Striped two-piece product shot | 1.250
+tf-gmg-red.jpg | Treadfix | Campaign look at Independence Arch | 1.250 | visual
+tf-arch.jpg | Treadfix | Kente pocket shirt at Black Star Gate | 0.987 | visual
+tf-barrel-front.jpg | Treadfix | Denim set at the Nkrumah Memorial Park | 1.250 | visual
+tf-faces-portrait.jpg | Treadfix | Face print shirt by the castle walls | 1.250 | visual
+tf-castle.jpg | Treadfix | Face print shirt, close portrait | 0.933 | visual
+tf-wig-navy.jpg | Treadfix | Striped two-piece product shot | 1.250 | visual
 
-sc-blackfriday.jpg | Signature Closet | Black Friday 40% off flyer | 1.250
-sc-smell.jpg | Signature Closet | Smell expensive, stay effortless | 1.250
-sc-20off.jpg | Signature Closet | 20% off any fragrance flyer | 1.250
-fl-signature.jpg | Signature Closet | Back to school double offer flyer | 1.250
-sc-fashion.jpg | Signature Closet | Designer fashion and accessories flyer | 1.148
+sc-blackfriday.jpg | Signature Closet | Black Friday 40% off flyer | 1.250 | design
+sc-smell.jpg | Signature Closet | Smell expensive, stay effortless | 1.250 | visual
+sc-20off.jpg | Signature Closet | 20% off any fragrance flyer | 1.250 | design
+fl-signature.jpg | Signature Closet | Back to school double offer flyer | 1.250 | design
+sc-fashion.jpg | Signature Closet | Designer fashion and accessories flyer | 1.148 | design
 
-ay-delivery.jpg | Ayiko | Delivery agent recruitment flyer | 1.250
-ay-missayiko.jpg | Ayiko | Miss Ayiko brand ambassador search | 1.000
+ay-delivery.jpg | Ayiko | Delivery agent recruitment flyer | 1.250 | design
+ay-missayiko.jpg | Ayiko | Miss Ayiko brand ambassador search | 1.000 | design
 
-lg-marmar.jpg | MarMar Hair Wonder | Brand logo | 0.783
-pk-marmar-shampoo.jpg | MarMar Hair Wonder | Natural shampoo label | 0.667
+lg-marmar.jpg | MarMar Hair Wonder | Brand logo | 0.783 | design
+pk-marmar-shampoo.jpg | MarMar Hair Wonder | Natural shampoo label | 0.667 | design
 
-fl-wealth.jpg | Global Cartel | Crypto trading masterclass flyer | 1.136
-lg-gc.jpg | Global Cartel | Wealth Institute logo | 1.000
+fl-wealth.jpg | Global Cartel | Crypto trading masterclass flyer | 1.136 | design
+lg-gc.jpg | Global Cartel | Wealth Institute logo | 1.000 | design
 
-wk-011.jpg | Warrior King (Concept) | Watch campaign with a wine-glass moment | 1.242
-wk-015.jpg | Warrior King (Concept) | Burgundy dial product shot | 1.242
+wk-011.jpg | Warrior King (Concept) | Watch campaign with a wine-glass moment | 1.242 | visual
+wk-015.jpg | Warrior King (Concept) | Burgundy dial product shot | 1.242 | visual
 
-pk-jeksal.jpg | More brands | Jeksal Ventures product range flyer | 1.250
-pk-mamti.jpg | More brands | Mamti granola pack label | 0.667
-lg-bea.jpg | More brands | Bea Royale logo mockup | 0.664
-lg-ayara1.jpg | More brands | Ayara brand welcome slide | 1.250
-fl-wss.jpg | More brands | Women Super Sunday church event flyer | 1.000
-fl-priscilla.jpg | More brands | Online income coaching flyer | 1.000
+pk-jeksal.jpg | More brands | Jeksal Ventures product range flyer | 1.250 | design
+pk-mamti.jpg | More brands | Mamti granola pack label | 0.667 | design
+lg-bea.jpg | More brands | Bea Royale logo mockup | 0.664 | design
+lg-ayara1.jpg | More brands | Ayara brand welcome slide | 1.250 | design
+fl-wss.jpg | More brands | Women Super Sunday church event flyer | 1.000 | design
+fl-priscilla.jpg | More brands | Online income coaching flyer | 1.000 | design
