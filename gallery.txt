@@ -15,6 +15,26 @@ my-ppw.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
 my-eid1.jpg | Maison Yusif | Eid promo, 5% off | 1.241 | design
 my-eid2.jpg | Maison Yusif | Eid Mubarak family edition | 1.241 | design
 my-sexfrag.jpg | Maison Yusif | If Sex Was a Perfume launch flyer | 1.250 | design
+my-m00.jpg | Maison Yusif | Rider resting on the horse in the snow | 1.241 | visual
+my-m01.jpg | Maison Yusif | Bottle held at the collarbone | 1.790 | visual
+my-m02.jpg | Maison Yusif | Pink bottle with wood and leaves | 1.000 | visual
+my-m03.jpg | Maison Yusif | Gloved hand portrait | 1.000 | visual
+my-m04.jpg | Maison Yusif | Bottle pressed into fresh snow | 1.241 | visual
+my-m05.jpg | Maison Yusif | Teal bottle in rippling water | 1.000 | visual
+my-m06.jpg | Maison Yusif | Teal bottle beauty smile | 1.241 | visual
+my-m07.jpg | Maison Yusif | Mirror corridor, men in black | 1.241 | visual
+my-m08.jpg | Maison Yusif | Bottle held to the cheek | 1.241 | visual
+my-m09.jpg | Maison Yusif | Gift box unveiled | 1.241 | visual
+my-m10.jpg | Maison Yusif | Light through the curtains | 1.241 | visual
+my-m11.jpg | Maison Yusif | Bottle in hand, green drapes | 1.241 | visual
+my-m12.jpg | Maison Yusif | Crowned bottle in a sand arch | 1.241 | visual
+my-m13.jpg | Maison Yusif | Green bottle in the desert arch | 1.241 | visual
+my-m14.jpg | Maison Yusif | Crystal cap bottle in the dunes | 1.241 | visual
+my-m15.jpg | Maison Yusif | Crystal cap on volcanic rock | 1.241 | visual
+my-m16.jpg | Maison Yusif | Crystal cap on a clay sphere | 1.241 | visual
+my-m17.jpg | Maison Yusif | Crowned bottle on travertine | 1.241 | visual
+my-m18.jpg | Maison Yusif | Leather bottle on brick and sand | 1.241 | visual
+my-m19.jpg | Maison Yusif | Teal bottle on brick and sand | 1.241 | visual
 my-n02.jpg | Maison Yusif | El Patron glass detail | 1.000 | visual
 my-n03.jpg | Maison Yusif | Gift-wrapped bottle on marble | 1.241 | visual
 my-n04.jpg | Maison Yusif | Valentine's heart ribbon still life | 1.241 | visual
