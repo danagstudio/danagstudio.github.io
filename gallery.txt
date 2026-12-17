@@ -5,6 +5,14 @@
 # The file name must match the file in the img folder exactly.
 # Lines starting with # are notes and are ignored.
 
+my-tul-1.jpg+my-tul-2.jpg+my-tul-3.jpg+my-tul-4.jpg+my-tul-5.jpg+my-tul-6.jpg+my-tul-7.jpg+my-tul-8.jpg+my-tul-9.jpg | Maison Yusif | Tulaale scent story | 1.000 | design
+my-ymj.jpg | Maison Yusif | Exclusive lunch welcome, London | 1.414 | design
+my-paris2.jpg | Maison Yusif | Experience Maison Yusif in Paris | 1.241 | design
+my-ppw.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
+my-eid1.jpg | Maison Yusif | Eid promo, 5% off | 1.241 | design
+my-eid2.jpg | Maison Yusif | Eid Mubarak family edition | 1.241 | design
+my-sexfrag.jpg | Maison Yusif | If Sex Was a Perfume launch flyer | 1.250 | design
+my-our04.jpg | Maison Yusif | Travel flatlay with boarding pass | 1.340 | visual
 my-s095.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.598 | design
 my-s094.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250 | design
 my-s104.jpg | Maison Yusif | The Beast official launch flyer | 1.251 | design
@@ -28,7 +36,6 @@ my-s079.jpg | Maison Yusif | The Vatican scent poster | 1.250 | design
 my-s014.jpg | Maison Yusif | Ghana outdoor billboard | 1.000 | design
 my-s015.jpg | Maison Yusif | Website display banner | 0.834 | design
 my-eoy-1.jpg+my-eoy-2.jpg+my-eoy-3.jpg+my-eoy-4.jpg+my-eoy-5.jpg | Maison Yusif | End of year sales campaign | 1.250 | design
-my-tul-1.jpg+my-tul-2.jpg+my-tul-3.jpg | Maison Yusif | Tulaale scent story | 1.000 | design
 my-s113.jpg | Maison Yusif | The Voyager with wings | 1.000 | visual
 my-s112.jpg | Maison Yusif | The Voyager in a pilot jacket | 1.000 | visual
 my-s110.jpg | Maison Yusif | Seaside portrait with the bottle | 1.241 | visual
