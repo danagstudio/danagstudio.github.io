@@ -30,22 +30,83 @@ my-paris.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | desig
 my-tamale.jpg | Maison Yusif | Tamale store opening announcement | 1.250 | design
 my-100k.jpg | Maison Yusif | 100K followers thank-you post | 1.250 | design
 
-ss-1028b.jpg | Scents & Spice | Woody Oud in warm light | 1.241 | visual
-ss-1028c.jpg | Scents & Spice | Beach campaign with Amber King | 1.241 | visual
-ss-stayahead.jpg | Scents & Spice | Instagram follow offer flyer | 1.333 | design
-ss-1028a.jpg | Scents & Spice | Bottle resting in the sand | 1.241 | visual
-ss-1118a.jpg | Scents & Spice | Endless Breeze product shot | 1.241 | visual
-ss-save5.jpg | Scents & Spice | Save 5% twice website offer | 1.632 | design
-ss-1028d.jpg | Scents & Spice | Amber King on the dunes | 1.241 | visual
-ss-1118b.jpg | Scents & Spice | Shoreline portrait with the bottle | 1.341 | visual
-ss-novmonth.jpg | Scents & Spice | Happy New Month post for November | 1.000 | design
-ss-084.jpg | Scents & Spice | Tailored model holding the signature bottle | 1.242 | visual
-ss-blackfriday.jpg | Scents & Spice | Black Friday sale flyer | 1.250 | design
-ss-086.jpg | Scents & Spice | Editorial portrait in a red coat | 1.242 | visual
-ss-school2.jpg | Scents & Spice | Back to school offer, men's edition | 1.251 | design
-ss-080.jpg | Scents & Spice | Enchantress beauty close-up | 1.242 | visual
-ss-restock.jpg | Scents & Spice | Back in stock flyer for customer favourites | 1.250 | design
-fl-ss-open.jpg | Scents & Spice | Kumasi store opening announcement | 1.252 | design
+ss-s76.jpg | Scents & Spice | Instagram follow offer flyer | 1.333 | design
+ss-s75.jpg | Scents & Spice | Black Friday sale flyer | 1.250 | design
+ss-s73.jpg | Scents & Spice | Save 5% twice website offer | 1.250 | design
+ss-s72.jpg | Scents & Spice | Happy New Month post for November | 1.000 | design
+ss-s69.jpg | Scents & Spice | Back to school offer, men's edition | 1.251 | design
+ss-s68.jpg | Scents & Spice | Founders' Day post | 1.000 | design
+ss-s66.jpg | Scents & Spice | Your faves are back in stock flyer | 1.250 | design
+ss-s54.jpg | Scents & Spice | Bring back your bottle refill offer | 1.241 | design
+ss-s53.jpg | Scents & Spice | Welcome back to school flyer | 1.213 | design
+ss-s52.jpg | Scents & Spice | Grand opening flyer for the first store | 1.000 | design
+ss-s51.jpg | Scents & Spice | Signature collection price list | 1.414 | design
+ss-s50.jpg | Scents & Spice | New scent arrivals flyer | 1.261 | design
+ss-s49.jpg | Scents & Spice | Nomad's Veil back in stock flyer | 1.250 | design
+ss-s00.jpg | Scents & Spice | Deal of the week flyer | 1.241 | design
+ss-s74.jpg | Scents & Spice | Beach portrait with the bottle | 1.341 | visual
+ss-s71.jpg | Scents & Spice | Amber King on the dunes | 1.241 | visual
+ss-s70.jpg | Scents & Spice | Woody Oud in warm light | 1.241 | visual
+ss-s67.jpg | Scents & Spice | Bottle on the football pitch | 1.250 | visual
+ss-s65.jpg | Scents & Spice | Bottles on dark water | 1.241 | visual
+ss-s64.jpg | Scents & Spice | Bottles with a notebook and flowers | 1.241 | visual
+ss-s63.jpg | Scents & Spice | Trio on paper | 1.241 | visual
+ss-s62.jpg | Scents & Spice | Duo on cream | 1.241 | visual
+ss-s61.jpg | Scents & Spice | Duo on white | 1.241 | visual
+ss-s60.jpg | Scents & Spice | Three bottles on pale blue | 1.241 | visual
+ss-s59.jpg | Scents & Spice | Woody Oud at golden hour | 1.250 | visual
+ss-s58.jpg | Scents & Spice | Bottle on slatted wood | 1.250 | visual
+ss-s57.jpg | Scents & Spice | Tropical Mirage with fruit | 1.250 | visual
+ss-s56.jpg | Scents & Spice | Portrait in black with the bottle | 1.241 | visual
+ss-s55.jpg | Scents & Spice | White suit campaign shot | 1.241 | visual
+ss-s48.jpg | Scents & Spice | Cosy knit portrait with the bottle | 1.241 | visual
+ss-s47.jpg | Scents & Spice | Bottle held in fur | 1.241 | visual
+ss-s46.jpg | Scents & Spice | Evening jacket detail shot | 1.241 | visual
+ss-s45.jpg | Scents & Spice | Coffee table lifestyle shot | 1.241 | visual
+ss-s44.jpg | Scents & Spice | Bottle held in soft light | 1.241 | visual
+ss-s43.jpg | Scents & Spice | Garden portrait with the bottle | 1.241 | visual
+ss-s42.jpg | Scents & Spice | Raised hand with the bottle | 1.241 | visual
+ss-s41.jpg | Scents & Spice | Floating bottle between hands | 1.241 | visual
+ss-s40.jpg | Scents & Spice | Bottle with heels and pearls | 1.241 | visual
+ss-s39.jpg | Scents & Spice | Morning in bed with the bottle | 1.250 | visual
+ss-s38.jpg | Scents & Spice | Portrait in a black top | 1.241 | visual
+ss-s37.jpg | Scents & Spice | Bottle cradled in both hands | 1.250 | visual
+ss-s36.jpg | Scents & Spice | Portrait with two bottles | 1.250 | visual
+ss-s35.jpg | Scents & Spice | Rebel Luxe on wood | 1.254 | visual
+ss-s34.jpg | Scents & Spice | Only You hanging in the car | 1.241 | visual
+ss-s33.jpg | Scents & Spice | Hands reaching for bottles in the sky | 1.241 | visual
+ss-s32.jpg | Scents & Spice | Street portrait with the bottle | 1.241 | visual
+ss-s31.jpg | Scents & Spice | Two bottles under water light | 1.241 | visual
+ss-s30.jpg | Scents & Spice | Golden silhouette hand shot | 1.250 | visual
+ss-s29.jpg | Scents & Spice | Low-key portrait with the bottle | 1.250 | visual
+ss-s28.jpg | Scents & Spice | Bottle in a cream sleeve | 1.250 | visual
+ss-s27.jpg | Scents & Spice | Silhouette with the bottle | 1.250 | visual
+ss-s26.jpg | Scents & Spice | Petal Dreams on rose petals | 1.241 | visual
+ss-s25.jpg | Scents & Spice | Soft portrait with the white cap | 1.250 | visual
+ss-s24.jpg | Scents & Spice | Portrait on burnt orange | 1.250 | visual
+ss-s23.jpg | Scents & Spice | Half-face portrait with the bottle | 1.250 | visual
+ss-s22.jpg | Scents & Spice | Bottle on glowing embers | 1.241 | visual
+ss-s21.jpg | Scents & Spice | Woody Oud in smoke | 1.250 | visual
+ss-s20.jpg | Scents & Spice | Bottle in teal light | 1.250 | visual
+ss-s19.jpg | Scents & Spice | Bottle on driftwood | 1.250 | visual
+ss-s18.jpg | Scents & Spice | Road trip selfie with the bottle | 1.241 | visual
+ss-s17.jpg | Scents & Spice | In-car campaign shot | 1.241 | visual
+ss-s16.jpg | Scents & Spice | Portrait in a red-walled room | 1.241 | visual
+ss-s15.jpg | Scents & Spice | Close portrait with the bottle | 1.241 | visual
+ss-s14.jpg | Scents & Spice | Bottle in rippled sand | 1.241 | visual
+ss-s13.jpg | Scents & Spice | Monochrome hand-held shot | 1.241 | visual
+ss-s12.jpg | Scents & Spice | Framing the bottle with both hands | 1.241 | visual
+ss-s11.jpg | Scents & Spice | Sunlit fitness campaign shot | 1.241 | visual
+ss-s10.jpg | Scents & Spice | Portrait on a green glass table | 1.241 | visual
+ss-s09.jpg | Scents & Spice | Bottle on the beach | 1.000 | visual
+ss-s08.jpg | Scents & Spice | Bottle on tan leather | 1.241 | visual
+ss-s07.jpg | Scents & Spice | Bottle in a beam of blue light | 1.241 | visual
+ss-s06.jpg | Scents & Spice | Portrait in red with the bottle | 1.241 | visual
+ss-s05.jpg | Scents & Spice | Playful portrait with the bottle | 1.000 | visual
+ss-s04.jpg | Scents & Spice | Bottle by the fireplace | 1.000 | visual
+ss-s03.jpg | Scents & Spice | Beauty portrait with the white-cap bottle | 1.241 | visual
+ss-s02.jpg | Scents & Spice | Bottle on black marble | 1.241 | visual
+ss-s01.jpg | Scents & Spice | Bottle in sand with leaf shadows | 1.241 | visual
 
 cc-masters.jpg | CARL-C | Master's in Education in Canada flyer | 1.250 | design
 cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250 | design
