@@ -44,7 +44,7 @@ h2{font-size:clamp(38px,5vw,64px);margin-top:16px}
 .btn.o:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.4)}
 .btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}.btn:hover svg{transform:translateX(4px)}
 /* reveal */
-[data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+[data-r]{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--d,0s)}
 [data-r].in{opacity:1;transform:none}
 /* nav */
 nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
@@ -130,6 +130,9 @@ nav .links a:hover{color:#fff;background:rgba(255,255,255,.06)}
 .car .cnt{position:absolute;top:10px;right:10px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(5,10,20,.65);backdrop-filter:blur(8px)}
 .car .dots{display:flex;gap:5px;justify-content:center;margin-top:10px}.car .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}.car .dots i.on{background:var(--gold);width:18px;border-radius:4px}
 @media(hover:none){.car .nv{opacity:1;width:32px;height:32px;font-size:18px}}
+.more{display:flex;justify-content:center;margin-top:26px}
+.more button{font:600 14px Inter,sans-serif;color:#fff;padding:13px 26px;border-radius:999px;border:1px solid rgba(255,193,7,.45);background:rgba(255,193,7,.06);cursor:pointer;transition:.3s}
+.more button:hover{background:rgba(255,193,7,.14);transform:translateY(-2px)}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
 .step{padding:30px 26px}
@@ -259,10 +262,12 @@ const INFO={
 'Jumash Sobo':['Flyer, label and product shot for a Sobo drink brand.',['Flyer','Label']],
 'Other designs':['Event, church and promo designs for people and organisations.',['Events','Flyers']],
 'Concepts':['Self-initiated campaigns for brands I admire. Not commissioned by the brands.',['Concept']],
-'Ayara':['Brand story carousel for a fashion label.',['Carousel','Brand story']]};
+'Ayara':['Brand story carousel for a fashion label.',['Carousel','Brand story']],
+'Drivemufti':['Christmas giveaway flyer for a car sales brand, with Maison Yusif.',['Promo flyer']],
+'Social media carousels':['Swipe-through posts for Instagram and LinkedIn. Swipe or tap the arrows.',['Carousels','Storytelling']]};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px 300px 0px',threshold:0});
 const watch=root=>root.querySelectorAll('[data-r]:not(.in)').forEach(el=>io.observe(el));
 watch(document);
 function count(el){const to=+el.dataset.to,t0=performance.now(),d=1800;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3),v=Math.round(to*e);el.textContent=el.dataset.fmt==='k'?(k===1?'1k+':v):(v+(el.dataset.plain?'':'+'));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -273,13 +278,14 @@ fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  document.getElementById('pills').innerHTML=C.map(c=>`<a href="#${slug(c)}">${esc(nm(c))}</a>`).join('');
  const names=C.filter(c=>!['More brands','Other designs','Concepts'].includes(c)).map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
  const blocks=[];C.forEach((c,i)=>{const ws=W.filter(w=>w[1]===c),small=ws.length<=3,last=blocks[blocks.length-1];if(small&&last&&last.small&&last.items.length===1)last.items.push([c,i,ws]);else blocks.push({small,items:[[c,i,ws]]})});
- const fig=(w,q)=>{const r=parseFloat(w[3])||1.25,fs=w[0].split('+');if(fs.length>1)return `<figure class="car" data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><div class="trk">${fs.map((f,k)=>`<img loading="lazy" src="img/${esc(f)}" alt="${esc(w[2])}, slide ${k+1}">`).join('')}</div><button class="nv p" aria-label="Previous slide">&#8249;</button><button class="nv n" aria-label="Next slide">&#8250;</button><span class="cnt">1 / ${fs.length}</span></div><div class="dots">${fs.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join('')}</div><figcaption>${esc(w[2])} · carousel</figcaption></figure>`;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
+ const fig=(w,q)=>{const r=parseFloat(w[3])||1.25,fs=w[0].split('+');if(fs.length>1)return `<figure class="car" data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><div class="trk">${fs.map((f,k)=>`<img loading="lazy" decoding="async" src="img/t/${esc(f)}" alt="${esc(w[2])}, slide ${k+1}">`).join('')}</div><button class="nv p" aria-label="Previous slide">&#8249;</button><button class="nv n" aria-label="Next slide">&#8250;</button><span class="cnt">1 / ${fs.length}</span></div><div class="dots">${fs.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join('')}</div><figcaption>${esc(w[2])} · carousel</figcaption></figure>`;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" decoding="async" src="img/t/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
  const mason=(ws,n)=>{n=Math.min(n,ws.length);const cols=Array.from({length:n},()=>({h:0,f:[]}));ws.forEach((w,q)=>{const c=cols.reduce((a,b)=>b.h<a.h-.05?b:a);c.f.push(fig(w,q));c.h+=(parseFloat(w[3])||1.25)+.18});return `<div class="mason">${cols.map(c=>`<div class="col">${c.f.join('')}</div>`).join('')}</div>`};
  const head=(c,i)=>{const inf=INFO[c]||['',[]];return `<div class="chead glass spot" data-r><div><div class="num">${String(i+1).padStart(2,'0')} / ${n}</div><h3>${esc(nm(c))}<i class="dot"></i></h3></div><p>${esc(inf[0])}</p><div class="tags">${inf[1].map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`};
  const pick=(k,f)=>{if(f<4)return f;for(const c of [4,3,5])if(k%c===0)return c;return 4};
- let lastBp='';
+ let lastBp='';const EXP=new Set();
+ document.getElementById('clients').addEventListener('click',e=>{const b=e.target.closest('.more button');if(!b)return;const c=b.dataset.c;EXP.has(c)?EXP.delete(c):EXP.add(c);const y=document.getElementById(slug(c));lastBp='';render();if(!EXP.has(c))document.getElementById(slug(c)).scrollIntoView({block:'start'})});
  const render=()=>{const w=innerWidth,bp=w<=640?'m':w<=1020?'t':'d';if(bp===lastBp)return;lastBp=bp;const full=bp==='d'?4:bp==='t'?3:2,half=2;
-  document.getElementById('clients').innerHTML=blocks.map(B=>B.items.length>1?`<div class="pair">${B.items.map(([c,i,ws])=>`<div class="client" id="${slug(c)}">${head(c,i)}${mason(ws,half)}</div>`).join('')}</div>`:B.items.map(([c,i,ws])=>{const D=ws.filter(w=>w[4]!=='visual'),V=ws.filter(w=>w[4]==='visual');const ord=[...ws.filter(w=>w[4]!=='visual'),...ws.filter(w=>w[4]==='visual')];const body=mason(ord,B.small?Math.min(ws.length,full):pick(ws.length,full));return `<div class="client" id="${slug(c)}">${head(c,i)}${body}</div>`}).join('')).join('');
+  document.getElementById('clients').innerHTML=blocks.map(B=>B.items.length>1?`<div class="pair">${B.items.map(([c,i,ws])=>`<div class="client" id="${slug(c)}">${head(c,i)}${mason(ws,half)}</div>`).join('')}</div>`:B.items.map(([c,i,ws])=>{const D=ws.filter(w=>w[4]!=='visual'),V=ws.filter(w=>w[4]==='visual');const ord=[...ws.filter(w=>w[4]!=='visual'),...ws.filter(w=>w[4]==='visual')];const lim=bp==='m'?8:12,open=EXP.has(c),shown=open?ord:ord.slice(0,lim);const body=mason(shown,B.small?Math.min(ws.length,full):pick(open?ws.length:Math.min(ws.length,lim),full))+(ord.length>lim?`<div class="more"><button data-c="${esc(c)}">${open?'Show less':'Show all '+ord.length+' works'}</button></div>`:'');return `<div class="client" id="${slug(c)}">${head(c,i)}${body}</div>`}).join('')).join('');
   watch(document.getElementById('clients'));if(window.__sec)window.__sec()};
  render();addEventListener('resize',render);
 
@@ -290,7 +296,7 @@ document.addEventListener('mousemove',e=>{const s=e.target.closest&&e.target.clo
 
 document.addEventListener('click',e=>{const b=e.target.closest('.car .nv');if(!b)return;e.stopPropagation();const t=b.closest('.car').querySelector('.trk');t.scrollBy({left:(b.classList.contains('n')?1:-1)*t.clientWidth})},true);
 document.addEventListener('scroll',e=>{const t=e.target;if(!t.classList||!t.classList.contains('trk'))return;const k=Math.round(t.scrollLeft/t.clientWidth),c=t.closest('.car');c.querySelector('.cnt').textContent=(k+1)+' / '+t.children.length;c.querySelectorAll('.dots i').forEach((d,i)=>d.classList.toggle('on',i===k))},true);
-const lb=document.getElementById('lb');document.addEventListener('click',e=>{const f=e.target.closest('.mason figure');if(f){const t=f.querySelector('.trk'),im=t?t.children[Math.round(t.scrollLeft/t.clientWidth)]:f.querySelector('img');lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
+const lb=document.getElementById('lb');document.addEventListener('click',e=>{const f=e.target.closest('.mason figure');if(f){const t=f.querySelector('.trk'),im=t?t.children[Math.round(t.scrollLeft/t.clientWidth)]:f.querySelector('img');lb.querySelector('img').src=im.src.replace('/img/t/','/img/');lb.querySelector('p').textContent=im.alt;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 const nav=document.getElementById('nav'),pills=document.getElementById('pills');addEventListener('scroll',()=>{nav.classList.toggle('s',scrollY>30);pills.classList.toggle('stuck',pills.getBoundingClientRect().top<=81)},{passive:true});
 const menu=document.getElementById('menu'),bg=document.getElementById('burger');bg.onclick=()=>{menu.classList.toggle('on');bg.classList.toggle('on')};menu.onclick=e=>{if(e.target.tagName==='A'){menu.classList.remove('on');bg.classList.remove('on')}};
