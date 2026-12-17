@@ -258,7 +258,8 @@ const INFO={
 "Liyah's Jewelry":['Promo flyers for a jewellery brand.',['Promo flyers']],
 'Jumash Sobo':['Flyer, label and product shot for a Sobo drink brand.',['Flyer','Label']],
 'Other designs':['Event, church and promo designs for people and organisations.',['Events','Flyers']],
-'Concepts':['Self-initiated campaigns for brands I admire.',['Concept']]};
+'Concepts':['Self-initiated campaigns for brands I admire. Not commissioned by the brands.',['Concept']],
+'Ayara':['Brand story carousel for a fashion label.',['Carousel','Brand story']]};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
@@ -270,7 +271,7 @@ fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  const W=t.split('\n').map(l=>l.trim()).filter(l=>l&&l[0]!=='#').map(l=>l.split('|').map(x=>x.trim())).filter(p=>p.length>=3);
  const C=[...new Set(W.map(w=>w[1]))],n=String(C.length).padStart(2,'0'),nm=c=>c.replace(' (Concept)','');
  document.getElementById('pills').innerHTML=C.map(c=>`<a href="#${slug(c)}">${esc(nm(c))}</a>`).join('');
- const names=C.filter(c=>c!=='More brands').map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
+ const names=C.filter(c=>!['More brands','Other designs','Concepts'].includes(c)).map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
  const blocks=[];C.forEach((c,i)=>{const ws=W.filter(w=>w[1]===c),small=ws.length<=3,last=blocks[blocks.length-1];if(small&&last&&last.small&&last.items.length===1)last.items.push([c,i,ws]);else blocks.push({small,items:[[c,i,ws]]})});
  const fig=(w,q)=>{const r=parseFloat(w[3])||1.25,fs=w[0].split('+');if(fs.length>1)return `<figure class="car" data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><div class="trk">${fs.map((f,k)=>`<img loading="lazy" src="img/${esc(f)}" alt="${esc(w[2])}, slide ${k+1}">`).join('')}</div><button class="nv p" aria-label="Previous slide">&#8249;</button><button class="nv n" aria-label="Next slide">&#8250;</button><span class="cnt">1 / ${fs.length}</span></div><div class="dots">${fs.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join('')}</div><figcaption>${esc(w[2])} · carousel</figcaption></figure>`;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
  const mason=(ws,n)=>{n=Math.min(n,ws.length);const cols=Array.from({length:n},()=>({h:0,f:[]}));ws.forEach((w,q)=>{const c=cols.reduce((a,b)=>b.h<a.h-.05?b:a);c.f.push(fig(w,q));c.h+=(parseFloat(w[3])||1.25)+.18});return `<div class="mason">${cols.map(c=>`<div class="col">${c.f.join('')}</div>`).join('')}</div>`};

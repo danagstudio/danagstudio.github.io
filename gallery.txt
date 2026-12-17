@@ -116,6 +116,7 @@ my-s006.jpg | Maison Yusif | Black Excellence held up close | 1.000 | visual
 my-s005.jpg | Maison Yusif | Black Excellence in a maroon suit | 1.000 | visual
 my-s001.jpg | Maison Yusif | Gloved unboxing of the collection | 1.501 | visual
 my-s000.jpg | Maison Yusif | Signature bottle in a dark suit | 1.501 | visual
+my-bbq.jpg | Maison Yusif | Fragrance launch and barbecue, Columbus | 1.507 | design
 
 ss-s76.jpg | Scents & Spice | Instagram follow offer flyer | 1.333 | design
 ss-s75.jpg | Scents & Spice | Black Friday sale flyer | 1.250 | design
@@ -253,16 +254,37 @@ js-2.jpg | Jumash Sobo | Sobo bottle with its label | 1.250 | visual
 
 lg-marmar.jpg | MarMar Hair Wonder | Brand logo | 0.783 | design
 pk-marmar-shampoo.jpg | MarMar Hair Wonder | Natural shampoo label | 0.667 | design
+mm-flyer.jpg | MarMar Hair Wonder | Natural hair care product flyer | 1.000 | design
+mm-castor.jpg | MarMar Hair Wonder | Black castor oil label | 0.391 | design
 
 fl-wealth.jpg | Global Cartel | Crypto trading masterclass flyer | 1.136 | design
 lg-gc.jpg | Global Cartel | Wealth Institute logo | 1.000 | design
 
-wk-011.jpg | Warrior King (Concept) | Watch campaign with a wine-glass moment | 1.242 | visual
-wk-015.jpg | Warrior King (Concept) | Burgundy dial product shot | 1.242 | visual
+ayara-1.jpg+ayara-2.jpg+ayara-3.jpg+ayara-4.jpg+ayara-5.jpg+ayara-6.jpg+ayara-7.jpg+ayara-8.jpg+ayara-9.jpg+ayara-10.jpg+ayara-11.jpg+ayara-12.jpg+ayara-13.jpg+ayara-14.jpg+ayara-15.jpg | Ayara | Brand story carousel, Tradition Refined | 1.250 | design
 
-pk-jeksal.jpg | More brands | Jeksal Ventures product range flyer | 1.250 | design
-pk-mamti.jpg | More brands | Mamti granola pack label | 0.667 | design
-lg-bea.jpg | More brands | Bea Royale logo mockup | 0.664 | design
-lg-ayara1.jpg | More brands | Ayara brand welcome slide | 1.250 | design
-fl-wss.jpg | More brands | Women Super Sunday church event flyer | 1.000 | design
-fl-priscilla.jpg | More brands | Online income coaching flyer | 1.000 | design
+wk-011.jpg | Concepts | Warrior King watches, watch campaign with a wine-glass moment | 1.242 | visual
+wk-015.jpg | Concepts | Warrior King watches, burgundy dial product shot | 1.242 | visual
+wk-n0.jpg | Concepts | Warrior King watches, green dial | 1.241 | visual
+wk-n1.jpg | Concepts | Warrior King watches, on the wrist | 1.241 | visual
+wk-n2.jpg | Concepts | Warrior King watches, wrist detail | 1.241 | visual
+wk-n3.jpg | Concepts | Warrior King watches, burgundy dial | 1.241 | visual
+balun-1.jpg+balun-2.jpg+balun-3.jpg+balun-4.jpg+balun-5.jpg+balun-6.jpg+balun-7.jpg+balun-8.jpg+balun-9.jpg+balun-10.jpg+balun-11.jpg+balun-12.jpg+balun-13.jpg+balun-14.jpg | Concepts | Balun SPD-01 launch carousel | 1.250 | design
+fty1-1.jpg+fty1-2.jpg+fty1-3.jpg+fty1-4.jpg+fty1-5.jpg+fty1-6.jpg+fty1-7.jpg+fty1-8.jpg+fty1-9.jpg+fty1-10.jpg | Concepts | Free The Youth x Air Jordan 3, carousel one | 1.250 | design
+fty2-1.jpg+fty2-2.jpg+fty2-3.jpg+fty2-4.jpg+fty2-5.jpg+fty2-6.jpg+fty2-7.jpg+fty2-8.jpg+fty2-9.jpg+fty2-10.jpg+fty2-11.jpg+fty2-12.jpg | Concepts | Free The Youth x Air Jordan 3, carousel two | 1.250 | design
+
+pk-jeksal.jpg | Other designs | Jeksal Ventures product range flyer | 1.250 | design
+pk-mamti.jpg | Other designs | Mamti granola pack label | 0.667 | design
+lg-bea.jpg | Other designs | Bea Royale logo mockup | 0.664 | design
+lg-ayara1.jpg | Other designs | Ayara brand welcome slide | 1.250 | design
+fl-wss.jpg | Other designs | Women Super Sunday church event flyer | 1.000 | design
+fl-priscilla.jpg | Other designs | Online income coaching flyer | 1.000 | design
+od-movie.jpg | Other designs | Church movie night flyer | 1.250 | design
+od-women.jpg | Other designs | Women Super Sunday programme flyer | 1.000 | design
+od-youthsun.jpg | Other designs | Youth Sunday flyer | 1.000 | design
+od-youth.jpg | Other designs | Final youth service flyer | 1.250 | design
+od-aktive.jpg | Other designs | Premium electronics flyer | 1.261 | design
+od-gloack1.jpg | Other designs | Home appliances store flyer | 1.000 | design
+od-gloack2.jpg | Other designs | Domestic equipment price flyer | 1.250 | design
+od-gloack3.jpg | Other designs | 3D logo mockup | 0.667 | design
+od-december.jpg | Other designs | We made it to December greeting | 1.250 | design
+od-billboard.jpg | Other designs | Billboard mockup | 0.714 | design
