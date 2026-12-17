@@ -121,6 +121,15 @@ nav .links a:hover{color:#fff;background:rgba(255,255,255,.06)}
 .kind{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk";font-weight:600;font-size:15px;letter-spacing:.04em;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid var(--line)}
 .kind span{font-size:12px;color:var(--gold);border:1px solid rgba(255,193,7,.35);border-radius:999px;padding:2px 9px}
 @media(max-width:1020px){.split2{grid-template-columns:1fr!important;gap:34px}}
+.car .fr{position:relative}
+.car .trk{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.car .trk::-webkit-scrollbar{display:none}
+.car .trk img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
+.car .nv{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(5,10,20,.6);backdrop-filter:blur(8px);color:#fff;font-size:22px;line-height:1;cursor:pointer;opacity:0;transition:opacity .3s}
+.car:hover .nv{opacity:1}.car .nv.p{left:10px}.car .nv.n{right:10px}
+.car .cnt{position:absolute;top:10px;right:10px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(5,10,20,.65);backdrop-filter:blur(8px)}
+.car .dots{display:flex;gap:5px;justify-content:center;margin-top:10px}.car .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}.car .dots i.on{background:var(--gold);width:18px;border-radius:4px}
+@media(hover:none){.car .nv{opacity:1;width:32px;height:32px;font-size:18px}}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
 .step{padding:30px 26px}
@@ -245,7 +254,11 @@ const INFO={
 'MarMar Hair Wonder':['Logo and product labels for a natural hair care line.',['Logo','Labels']],
 'Global Cartel':['Logo and event flyers for a wealth education brand.',['Logo','Event flyers']],
 'Warrior King (Concept)':['Concept campaign visuals for a watch brand.',['Concept']],
-'More brands':['Flyers, labels and logos for small businesses.',['Flyers','Labels','Logos']]};
+'More brands':['Flyers, labels and logos for small businesses.',['Flyers','Labels','Logos']],
+"Liyah's Jewelry":['Promo flyers for a jewellery brand.',['Promo flyers']],
+'Jumash Sobo':['Flyer, label and product shot for a Sobo drink brand.',['Flyer','Label']],
+'Other designs':['Event, church and promo designs for people and organisations.',['Events','Flyers']],
+'Concepts':['Self-initiated campaigns for brands I admire.',['Concept']]};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
@@ -259,7 +272,7 @@ fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  document.getElementById('pills').innerHTML=C.map(c=>`<a href="#${slug(c)}">${esc(nm(c))}</a>`).join('');
  const names=C.filter(c=>c!=='More brands').map(nm);document.getElementById('mq').innerHTML=[...names,...names].map(x=>`<span>${esc(x)}</span>`).join('');
  const blocks=[];C.forEach((c,i)=>{const ws=W.filter(w=>w[1]===c),small=ws.length<=3,last=blocks[blocks.length-1];if(small&&last&&last.small&&last.items.length===1)last.items.push([c,i,ws]);else blocks.push({small,items:[[c,i,ws]]})});
- const fig=(w,q)=>{const r=parseFloat(w[3])||1.25;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
+ const fig=(w,q)=>{const r=parseFloat(w[3])||1.25,fs=w[0].split('+');if(fs.length>1)return `<figure class="car" data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><div class="trk">${fs.map((f,k)=>`<img loading="lazy" src="img/${esc(f)}" alt="${esc(w[2])}, slide ${k+1}">`).join('')}</div><button class="nv p" aria-label="Previous slide">&#8249;</button><button class="nv n" aria-label="Next slide">&#8250;</button><span class="cnt">1 / ${fs.length}</span></div><div class="dots">${fs.map((_,k)=>`<i${k?'':' class="on"'}></i>`).join('')}</div><figcaption>${esc(w[2])} · carousel</figcaption></figure>`;return `<figure data-r style="--d:${(q%4)*.07}s"><div class="fr" style="aspect-ratio:1/${r}"><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onerror="this.closest('figure').remove()"></div><figcaption>${esc(w[2])}</figcaption></figure>`};
  const mason=(ws,n)=>{n=Math.min(n,ws.length);const cols=Array.from({length:n},()=>({h:0,f:[]}));ws.forEach((w,q)=>{const c=cols.reduce((a,b)=>b.h<a.h-.05?b:a);c.f.push(fig(w,q));c.h+=(parseFloat(w[3])||1.25)+.18});return `<div class="mason">${cols.map(c=>`<div class="col">${c.f.join('')}</div>`).join('')}</div>`};
  const head=(c,i)=>{const inf=INFO[c]||['',[]];return `<div class="chead glass spot" data-r><div><div class="num">${String(i+1).padStart(2,'0')} / ${n}</div><h3>${esc(nm(c))}<i class="dot"></i></h3></div><p>${esc(inf[0])}</p><div class="tags">${inf[1].map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`};
  const pick=(k,f)=>{if(f<4)return f;for(const c of [4,3,5])if(k%c===0)return c;return 4};
@@ -273,7 +286,10 @@ fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{
  addEventListener('scroll',()=>{let k=-1;C.forEach((c,i)=>{const s=document.getElementById(slug(c));if(s&&s.getBoundingClientRect().top<220)k=i});pl.forEach((a,i)=>a.classList.toggle('on',i===k))},{passive:true});
 });
 document.addEventListener('mousemove',e=>{const s=e.target.closest&&e.target.closest('.spot');if(!s)return;const r=s.getBoundingClientRect();s.style.setProperty('--x',(e.clientX-r.left)+'px');s.style.setProperty('--y',(e.clientY-r.top)+'px')});
-const lb=document.getElementById('lb');document.addEventListener('click',e=>{const f=e.target.closest('.mason figure');if(f){const im=f.querySelector('img');lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
+
+document.addEventListener('click',e=>{const b=e.target.closest('.car .nv');if(!b)return;e.stopPropagation();const t=b.closest('.car').querySelector('.trk');t.scrollBy({left:(b.classList.contains('n')?1:-1)*t.clientWidth})},true);
+document.addEventListener('scroll',e=>{const t=e.target;if(!t.classList||!t.classList.contains('trk'))return;const k=Math.round(t.scrollLeft/t.clientWidth),c=t.closest('.car');c.querySelector('.cnt').textContent=(k+1)+' / '+t.children.length;c.querySelectorAll('.dots i').forEach((d,i)=>d.classList.toggle('on',i===k))},true);
+const lb=document.getElementById('lb');document.addEventListener('click',e=>{const f=e.target.closest('.mason figure');if(f){const t=f.querySelector('.trk'),im=t?t.children[Math.round(t.scrollLeft/t.clientWidth)]:f.querySelector('img');lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')}});lb.onclick=()=>lb.classList.remove('on');
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 const nav=document.getElementById('nav'),pills=document.getElementById('pills');addEventListener('scroll',()=>{nav.classList.toggle('s',scrollY>30);pills.classList.toggle('stuck',pills.getBoundingClientRect().top<=81)},{passive:true});
 const menu=document.getElementById('menu'),bg=document.getElementById('burger');bg.onclick=()=>{menu.classList.toggle('on');bg.classList.toggle('on')};menu.onclick=e=>{if(e.target.tagName==='A'){menu.classList.remove('on');bg.classList.remove('on')}};

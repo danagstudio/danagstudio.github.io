@@ -52,12 +52,37 @@ cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250 | design
 cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai | 1.250 | design
 cc-newmonth.jpg | CARL-C | Happy New Month post for December | 1.250 | design
 
-tf-gmg-red.jpg | Treadfix | Campaign look at Independence Arch | 1.250 | visual
-tf-arch.jpg | Treadfix | Kente pocket shirt at Black Star Gate | 0.987 | visual
-tf-barrel-front.jpg | Treadfix | Denim set at the Nkrumah Memorial Park | 1.250 | visual
-tf-faces-portrait.jpg | Treadfix | Face print shirt by the castle walls | 1.250 | visual
-tf-castle.jpg | Treadfix | Face print shirt, close portrait | 0.933 | visual
-tf-wig-navy.jpg | Treadfix | Striped two-piece product shot | 1.250 | visual
+tf-s00.jpg | Treadfix | Happy New Month post | 1.250 | design
+tf-s01.jpg | Treadfix | Embroidered motif trouser detail | 1.250 | visual
+tf-s02.jpg | Treadfix | Wrapped in Gratitude embroidery detail | 1.250 | visual
+tf-s03.jpg | Treadfix | Campaign look at Independence Arch | 1.250 | visual
+tf-s04.jpg | Treadfix | Back print at Independence Arch | 1.250 | visual
+tf-s05.jpg | Treadfix | Plaid pocket shirt, studio front | 1.250 | visual
+tf-s06.jpg | Treadfix | Full white look, studio | 1.250 | visual
+tf-s07.jpg | Treadfix | Pinstripe shirt detail | 1.250 | visual
+tf-s08.jpg | Treadfix | Pinstripe set with tote | 1.250 | visual
+tf-s09.jpg | Treadfix | Pinstripe two-piece, front | 1.250 | visual
+tf-s10.jpg | Treadfix | Pinstripe two-piece, side | 1.491 | visual
+tf-s11.jpg | Treadfix | White set with black tote | 1.250 | visual
+tf-s12.jpg | Treadfix | Cream camp-collar shirt | 1.250 | visual
+tf-s13.jpg | Treadfix | Back print with tote, studio | 1.250 | visual
+tf-s14.jpg | Treadfix | Walking shot at Black Star Gate | 1.250 | visual
+tf-s15.jpg | Treadfix | Back view at Black Star Gate | 1.250 | visual
+tf-s16.jpg | Treadfix | Sunglasses look at the Arch | 1.250 | visual
+tf-s17.jpg | Treadfix | White set with tote, front | 1.250 | visual
+tf-s18.jpg | Treadfix | White set, back view | 1.250 | visual
+tf-s19.jpg | Treadfix | Face print shirt at the castle | 1.251 | visual
+tf-s20.jpg | Treadfix | Face print look by the castle walls | 1.251 | visual
+tf-s21.jpg | Treadfix | Striped drawstring shorts | 1.250 | visual
+tf-s22.jpg | Treadfix | Multi-stripe shorts | 1.250 | visual
+tf-s23.jpg | Treadfix | Striped camp shirt | 1.250 | visual
+tf-s24.jpg | Treadfix | Blue jacket and wide denim | 1.251 | visual
+tf-s25.jpg | Treadfix | Chevron two-piece set | 1.251 | visual
+tf-s26.jpg | Treadfix | Contrast-collar shirt, seated | 1.251 | visual
+tf-s27.jpg | Treadfix | Chevron set on the rail | 1.251 | visual
+tf-s28.jpg | Treadfix | Chevron set, full look | 1.251 | visual
+tf-s29.jpg | Treadfix | Striped knit polo | 1.251 | visual
+tf-s30.jpg | Treadfix | Grey shorts set at the memorial park | 1.241 | visual
 
 sc-blackfriday.jpg | Signature Closet | Black Friday 40% off flyer | 1.250 | design
 sc-smell.jpg | Signature Closet | Smell expensive, stay effortless | 1.250 | visual
@@ -65,8 +90,18 @@ sc-20off.jpg | Signature Closet | 20% off any fragrance flyer | 1.250 | design
 fl-signature.jpg | Signature Closet | Back to school double offer flyer | 1.250 | design
 sc-fashion.jpg | Signature Closet | Designer fashion and accessories flyer | 1.148 | design
 
-ay-delivery.jpg | Ayiko | Delivery agent recruitment flyer | 1.250 | design
-ay-missayiko.jpg | Ayiko | Miss Ayiko brand ambassador search | 1.000 | design
+ay-s0.jpg | Ayiko | Hiring post for the Ayiko beta team | 1.250 | design
+ay-s1.jpg | Ayiko | Beta team hiring post, team edition | 1.250 | design
+ay-s2.jpg | Ayiko | Beta team hiring post, portrait edition | 1.250 | design
+ay-s3.jpg | Ayiko | Ayiko Store platform services | 1.250 | design
+ay-s4.jpg | Ayiko | Delivery agent recruitment flyer | 1.250 | design
+
+lj-1.jpg | Liyah's Jewelry | Jewellery for every style flyer | 1.250 | design
+lj-2.jpg | Liyah's Jewelry | What we sell flyer | 1.251 | design
+
+js-1.jpg | Jumash Sobo | Authentic Sobo drink flyer | 1.250 | design
+js-3.jpg | Jumash Sobo | Sobo bottle label | 0.357 | design
+js-2.jpg | Jumash Sobo | Sobo bottle with its label | 1.250 | visual
 
 lg-marmar.jpg | MarMar Hair Wonder | Brand logo | 0.783 | design
 pk-marmar-shampoo.jpg | MarMar Hair Wonder | Natural shampoo label | 0.667 | design
