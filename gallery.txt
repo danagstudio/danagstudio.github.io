@@ -5,12 +5,33 @@
 # The file name must match the file in the img folder exactly.
 # Lines starting with # are notes and are ignored.
 
+my-n00.jpg | Maison Yusif | Experience The Beast welcome post | 0.800 | design
+my-n01.jpg | Maison Yusif | The Beast hand-held poster | 0.800 | design
+my-n10.jpg | Maison Yusif | Valentine treat, 5% off | 1.241 | design
+my-n11.jpg | Maison Yusif | Special Valentine treat flyer | 1.241 | design
 my-ymj.jpg | Maison Yusif | Exclusive lunch welcome, London | 1.414 | design
 my-paris2.jpg | Maison Yusif | Experience Maison Yusif in Paris | 1.241 | design
 my-ppw.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
 my-eid1.jpg | Maison Yusif | Eid promo, 5% off | 1.241 | design
 my-eid2.jpg | Maison Yusif | Eid Mubarak family edition | 1.241 | design
 my-sexfrag.jpg | Maison Yusif | If Sex Was a Perfume launch flyer | 1.250 | design
+my-n02.jpg | Maison Yusif | El Patron glass detail | 1.000 | visual
+my-n03.jpg | Maison Yusif | Gift-wrapped bottle on marble | 1.241 | visual
+my-n04.jpg | Maison Yusif | Valentine's heart ribbon still life | 1.241 | visual
+my-n05.jpg | Maison Yusif | Valentine's red boot campaign | 1.241 | visual
+my-n06.jpg | Maison Yusif | Rider and horse in a navy suit | 1.241 | visual
+my-n07.jpg | Maison Yusif | Bottle held behind the back | 1.241 | visual
+my-n08.jpg | Maison Yusif | Beauty portrait with the bottle | 1.241 | visual
+my-n09.jpg | Maison Yusif | Discovery set opened in hand | 1.241 | visual
+my-n12.jpg | Maison Yusif | Discovery vials on red | 1.250 | visual
+my-n13.jpg | Maison Yusif | Trio on a luxury car dash | 1.250 | visual
+my-n14.jpg | Maison Yusif | Bottle with fur and a red veil | 1.250 | visual
+my-n15.jpg | Maison Yusif | Morning coffee flatlay | 1.250 | visual
+my-n16.jpg | Maison Yusif | Teal bottle at the gate | 1.250 | visual
+my-n17.jpg | Maison Yusif | Leather to Excellence at dusk | 1.241 | visual
+my-n18.jpg | Maison Yusif | Bottle in the mirror | 1.250 | visual
+my-n19.jpg | Maison Yusif | The Beast on the piano | 1.241 | visual
+my-n20.jpg | Maison Yusif | Golden-hour portrait with the bottle | 1.241 | visual
 my-our04.jpg | Maison Yusif | Travel flatlay with boarding pass | 1.340 | visual
 my-s095.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.598 | design
 my-s094.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250 | design
