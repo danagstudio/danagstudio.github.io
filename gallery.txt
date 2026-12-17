@@ -5,30 +5,117 @@
 # The file name must match the file in the img folder exactly.
 # Lines starting with # are notes and are ignored.
 
-my-279.jpg | Maison Yusif | Gloved reveal of a signature bottle | 1.241 | visual
-my-274.jpg | Maison Yusif | Exclyusif in hand, evening campaign | 1.241 | visual
-my-259.jpg | Maison Yusif | Exclyusif on glass, launch visual | 1.250 | visual
-my-columbus.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.250 | design
-my-280.jpg | Maison Yusif | Gloved close-up of the bottle | 1.241 | visual
-my-276.jpg | Maison Yusif | Desert campaign shot in white | 1.241 | visual
-my-271.jpg | Maison Yusif | Bottle on the writing desk | 1.241 | visual
-my-exclyusif.jpg | Maison Yusif | Exclyusif product launch flyer | 1.321 | design
-my-265.jpg | Maison Yusif | City view still life | 1.250 | visual
-my-264.jpg | Maison Yusif | Candlelit dinner still life | 1.250 | visual
-my-263.jpg | Maison Yusif | Fountain of Youth on still water | 1.250 | visual
-my-beast-nj.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250 | design
-my-260.jpg | Maison Yusif | The Beast lifted from its arch | 1.250 | visual
-my-262.jpg | Maison Yusif | Golden cap in soft light | 1.250 | visual
-my-253.jpg | Maison Yusif | The Beast on a plinth | 1.241 | visual
-my-245b.jpg | Maison Yusif | Leather to Excellence with the stallion | 1.241 | visual
-my-238.jpg | Maison Yusif | Fragrance moment in red light | 1.250 | visual
-my-223.jpg | Maison Yusif | Discovery set packaging | 1.241 | visual
-my-228.jpg | Maison Yusif | Discovery set in hand | 1.241 | visual
-my-dallas.jpg | Maison Yusif | Dallas Fragrance Experience exhibitor flyer | 1.250 | design
-my-fragcon.jpg | Maison Yusif | FragCon Houston exhibitor flyer | 1.000 | design
-my-paris.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
-my-tamale.jpg | Maison Yusif | Tamale store opening announcement | 1.250 | design
-my-100k.jpg | Maison Yusif | 100K followers thank-you post | 1.250 | design
+my-s095.jpg | Maison Yusif | The Beast launch flyer, Columbus edition | 1.598 | design
+my-s094.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition | 1.250 | design
+my-s104.jpg | Maison Yusif | The Beast official launch flyer | 1.251 | design
+my-s096.jpg | Maison Yusif | The Beast launch in Ghana | 1.250 | design
+my-s093.jpg | Maison Yusif | Tamale store opening announcement | 1.250 | design
+my-s108.jpg | Maison Yusif | Dallas Fragrance Experience exhibitor flyer | 1.250 | design
+my-s016.jpg | Maison Yusif | FragCon Houston exhibitor flyer | 1.000 | design
+my-s022.jpg | Maison Yusif | Find Maison Yusif in New York | 1.241 | design
+my-s107.jpg | Maison Yusif | 100K followers thank-you post | 1.250 | design
+my-s109.jpg | Maison Yusif | This Christmas we're giving back | 1.250 | design
+my-s092.jpg | Maison Yusif | Fly Ghana in-flight campaign | 1.250 | design
+my-s097.jpg | Maison Yusif | The Beast product page | 1.414 | design
+my-s098.jpg | Maison Yusif | USA price list | 1.414 | design
+my-s111.jpg | Maison Yusif | New price list | 1.250 | design
+my-s002.jpg | Maison Yusif | The Beast product poster | 1.600 | design
+my-s003.jpg | Maison Yusif | The Beast crown bottle poster | 1.000 | design
+my-s004.jpg | Maison Yusif | The unboxing ritual post | 1.000 | design
+my-s020.jpg | Maison Yusif | Eid Mubarak promo | 1.241 | design
+my-s021.jpg | Maison Yusif | Father's Day post | 1.250 | design
+my-s079.jpg | Maison Yusif | The Vatican scent poster | 1.250 | design
+my-s014.jpg | Maison Yusif | Ghana outdoor billboard | 1.000 | design
+my-s015.jpg | Maison Yusif | Website display banner | 0.834 | design
+my-eoy-1.jpg+my-eoy-2.jpg+my-eoy-3.jpg+my-eoy-4.jpg+my-eoy-5.jpg | Maison Yusif | End of year sales campaign | 1.250 | design
+my-tul-1.jpg+my-tul-2.jpg+my-tul-3.jpg | Maison Yusif | Tulaale scent story | 1.000 | design
+my-s113.jpg | Maison Yusif | The Voyager with wings | 1.000 | visual
+my-s112.jpg | Maison Yusif | The Voyager in a pilot jacket | 1.000 | visual
+my-s110.jpg | Maison Yusif | Seaside portrait with the bottle | 1.241 | visual
+my-s106.jpg | Maison Yusif | Exclyusif with a suit and watch | 1.241 | visual
+my-s105.jpg | Maison Yusif | Seaside campaign in stripes | 1.250 | visual
+my-s091.jpg | Maison Yusif | Gloved reveal of a signature bottle | 1.241 | visual
+my-s090.jpg | Maison Yusif | Bottle on red fur | 1.241 | visual
+my-s089.jpg | Maison Yusif | Bottle on a stone ledge | 1.241 | visual
+my-s088.jpg | Maison Yusif | Exclyusif in hand, evening campaign | 1.241 | visual
+my-s087.jpg | Maison Yusif | Bottle in cracked earth | 1.241 | visual
+my-s086.jpg | Maison Yusif | Fountain of Youth on still water | 1.250 | visual
+my-s085.jpg | Maison Yusif | Bottle on a teal mirror | 1.250 | visual
+my-s084.jpg | Maison Yusif | Exclyusif on glass | 1.250 | visual
+my-s083.jpg | Maison Yusif | Bottle on draped linen | 1.250 | visual
+my-s082.jpg | Maison Yusif | Bottle in morning light | 1.250 | visual
+my-s081.jpg | Maison Yusif | The scent moment | 1.250 | visual
+my-s080.jpg | Maison Yusif | The Beast lifted from its box | 1.250 | visual
+my-s078.jpg | Maison Yusif | Shea butter on a silver tray | 1.241 | visual
+my-s077.jpg | Maison Yusif | Shea butter skincare moment | 1.241 | visual
+my-s076.jpg | Maison Yusif | Bottle on blueprint paper | 1.241 | visual
+my-s075.jpg | Maison Yusif | Shea butter gift set | 1.241 | visual
+my-s074.jpg | Maison Yusif | Bottle between silhouetted hands | 1.254 | visual
+my-s073.jpg | Maison Yusif | Leather to Excellence with the stallion | 1.241 | visual
+my-s072.jpg | Maison Yusif | Shea butter on a towel | 1.251 | visual
+my-s071.jpg | Maison Yusif | Bottle on a vintage suitcase | 1.254 | visual
+my-s070.jpg | Maison Yusif | Bottle on sheet music | 1.254 | visual
+my-s069.jpg | Maison Yusif | Bottle on volcanic rock | 1.250 | visual
+my-s068.jpg | Maison Yusif | The Beast on dark rock | 1.250 | visual
+my-s067.jpg | Maison Yusif | Street style with The Empress | 1.250 | visual
+my-s066.jpg | Maison Yusif | Leather to Excellence on driftwood | 1.250 | visual
+my-s065.jpg | Maison Yusif | The Beast held against navy | 1.250 | visual
+my-s064.jpg | Maison Yusif | Discovery set on cream | 1.241 | visual
+my-s063.jpg | Maison Yusif | Discovery set packaging | 1.241 | visual
+my-s062.jpg | Maison Yusif | Campaign portrait with the crown bottle | 1.250 | visual
+my-s061.jpg | Maison Yusif | Campaign portrait in black | 1.250 | visual
+my-s060.jpg | Maison Yusif | Campaign portrait in gold | 1.250 | visual
+my-s059.jpg | Maison Yusif | Campaign portrait in white | 1.033 | visual
+my-s058.jpg | Maison Yusif | The Beast on a chessboard | 1.250 | visual
+my-s057.jpg | Maison Yusif | Hand reaching in red light | 1.250 | visual
+my-s056.jpg | Maison Yusif | The Beast in the sand | 1.241 | visual
+my-s055.jpg | Maison Yusif | Bottle on a velvet cape | 1.241 | visual
+my-s054.jpg | Maison Yusif | Relaxed portrait on a white sofa | 1.000 | visual
+my-s053.jpg | Maison Yusif | Ribbon-wrapped bottle | 1.241 | visual
+my-s052.jpg | Maison Yusif | Exclyusif label close-up | 1.241 | visual
+my-s051.jpg | Maison Yusif | Vintage car campaign | 1.241 | visual
+my-s050.jpg | Maison Yusif | Spritz at the kitchen sink | 1.241 | visual
+my-s049.jpg | Maison Yusif | Offered from an open hand | 1.241 | visual
+my-s048.jpg | Maison Yusif | The Beast in the fire | 1.241 | visual
+my-s047.jpg | Maison Yusif | Bottle on its side, warm light | 1.241 | visual
+my-s046.jpg | Maison Yusif | Exclyusif on brick | 1.241 | visual
+my-s045.jpg | Maison Yusif | Bad Influence on gold | 1.241 | visual
+my-s044.jpg | Maison Yusif | Gloved bottle preparation | 1.241 | visual
+my-s043.jpg | Maison Yusif | Bottle on a sunlit back | 1.370 | visual
+my-s042.jpg | Maison Yusif | Woman and horse portrait | 1.370 | visual
+my-s041.jpg | Maison Yusif | Bottle on a carved plinth | 1.241 | visual
+my-s040.jpg | Maison Yusif | Bottle on a stone pillar | 1.241 | visual
+my-s039.jpg | Maison Yusif | Desert campaign in cream | 1.241 | visual
+my-s038.jpg | Maison Yusif | Black and white morning shot | 1.241 | visual
+my-s037.jpg | Maison Yusif | Discovery set lifestyle collage | 1.241 | visual
+my-s036.jpg | Maison Yusif | Low-light portrait with the bottle | 1.241 | visual
+my-s035.jpg | Maison Yusif | Beauty portrait with the bottle | 1.241 | visual
+my-s034.jpg | Maison Yusif | Bottle on a stone sphere | 1.241 | visual
+my-s033.jpg | Maison Yusif | Luxury bag and watch still life | 1.241 | visual
+my-s032.jpg | Maison Yusif | Exclyusif in the dark | 1.241 | visual
+my-s031.jpg | Maison Yusif | Bottle held in silk | 1.241 | visual
+my-s030.jpg | Maison Yusif | Portrait in a rose arch | 1.000 | visual
+my-s029.jpg | Maison Yusif | Rider and horse campaign | 1.241 | visual
+my-s028.jpg | Maison Yusif | Red dress in the snow with a horse | 1.793 | visual
+my-s027.jpg | Maison Yusif | Veteran portrait with the bottle | 1.340 | visual
+my-s026.jpg | Maison Yusif | Military portrait with the bottle | 1.340 | visual
+my-s025.jpg | Maison Yusif | Beauty close-up with a gold bottle | 1.340 | visual
+my-s024.jpg | Maison Yusif | Beauty close-up with a pink bottle | 1.340 | visual
+my-s023.jpg | Maison Yusif | Lab coat perfumer shot | 1.000 | visual
+my-s019.jpg | Maison Yusif | Discovery collection at the table | 1.500 | visual
+my-s018.jpg | Maison Yusif | Black Excellence with a leather bag | 1.000 | visual
+my-s017.jpg | Maison Yusif | Bad Influence date night | 1.501 | visual
+my-s013.jpg | Maison Yusif | Valentine's gift surprise | 1.241 | visual
+my-s012.jpg | Maison Yusif | Valentine's moment for two | 1.241 | visual
+my-s011.jpg | Maison Yusif | Leather to Excellence on a leather sofa | 1.000 | visual
+my-s010.jpg | Maison Yusif | Leather to Excellence on horseback | 1.000 | visual
+my-s009.jpg | Maison Yusif | Fountain of Youth on pastel stone | 1.500 | visual
+my-s008.jpg | Maison Yusif | Empress at the vanity mirror | 1.000 | visual
+my-s007.jpg | Maison Yusif | Black Excellence by the statue | 1.500 | visual
+my-s006.jpg | Maison Yusif | Black Excellence held up close | 1.000 | visual
+my-s005.jpg | Maison Yusif | Black Excellence in a maroon suit | 1.000 | visual
+my-s001.jpg | Maison Yusif | Gloved unboxing of the collection | 1.501 | visual
+my-s000.jpg | Maison Yusif | Signature bottle in a dark suit | 1.501 | visual
 
 ss-s76.jpg | Scents & Spice | Instagram follow offer flyer | 1.333 | design
 ss-s75.jpg | Scents & Spice | Black Friday sale flyer | 1.250 | design
