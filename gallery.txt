@@ -15,6 +15,18 @@ my-ppw.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer | 1.261 | design
 my-eid1.jpg | Maison Yusif | Eid promo, 5% off | 1.241 | design
 my-eid2.jpg | Maison Yusif | Eid Mubarak family edition | 1.241 | design
 my-sexfrag.jpg | Maison Yusif | If Sex Was a Perfume launch flyer | 1.250 | design
+my-k00.jpg | Maison Yusif | Leather jacket portrait | 1.241 | visual
+my-k01.jpg | Maison Yusif | Red gift box reveal | 1.241 | visual
+my-k02.jpg | Maison Yusif | Red shirt portrait with the bottle | 1.241 | visual
+my-k03.jpg | Maison Yusif | Crowned bottle on travertine steps | 1.241 | visual
+my-k04.jpg | Maison Yusif | Leather and green duo on slate | 1.241 | visual
+my-k05.jpg | Maison Yusif | Two-bottle smile on brown | 1.241 | visual
+my-k06.jpg | Maison Yusif | Two-bottle smile on blue | 1.241 | visual
+my-k07.jpg | Maison Yusif | Valentine's couple close-up | 1.241 | visual
+my-k08.jpg | Maison Yusif | Couple with the bottle at the shoulder | 1.241 | visual
+my-k09.jpg | Maison Yusif | Black and white kiss with the bottle | 1.241 | visual
+my-k10.jpg | Maison Yusif | Green bottle on green velvet | 1.241 | visual
+my-k11.jpg | Maison Yusif | Couple with the discovery set | 1.241 | visual
 my-m00.jpg | Maison Yusif | Rider resting on the horse in the snow | 1.241 | visual
 my-m01.jpg | Maison Yusif | Bottle held at the collarbone | 1.790 | visual
 my-m02.jpg | Maison Yusif | Pink bottle with wood and leaves | 1.000 | visual
