@@ -253,11 +253,6 @@ ss-s03.jpg | Scents & Spice | Beauty portrait with the white-cap bottle | 1.241 
 ss-s02.jpg | Scents & Spice | Bottle on black marble | 1.241 | visual
 ss-s01.jpg | Scents & Spice | Bottle in sand with leaf shadows | 1.241 | visual
 
-cc-masters.jpg | CARL-C | Master's in Education in Canada flyer | 1.250 | design
-cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250 | design
-cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai | 1.250 | design
-cc-newmonth.jpg | CARL-C | Happy New Month post for December | 1.250 | design
-
 tf-s00.jpg | Treadfix | Happy New Month post | 1.250 | design
 tf-s01.jpg | Treadfix | Embroidered motif trouser detail | 1.250 | visual
 tf-s02.jpg | Treadfix | Wrapped in Gratitude embroidery detail | 1.250 | visual
@@ -290,17 +285,22 @@ tf-s28.jpg | Treadfix | Chevron set, full look | 1.251 | visual
 tf-s29.jpg | Treadfix | Striped knit polo | 1.251 | visual
 tf-s30.jpg | Treadfix | Grey shorts set at the memorial park | 1.241 | visual
 
-sc-blackfriday.jpg | Signature Closet | Black Friday 40% off flyer | 1.250 | design
-sc-smell.jpg | Signature Closet | Smell expensive, stay effortless | 1.250 | visual
-sc-20off.jpg | Signature Closet | 20% off any fragrance flyer | 1.250 | design
-fl-signature.jpg | Signature Closet | Back to school double offer flyer | 1.250 | design
-sc-fashion.jpg | Signature Closet | Designer fashion and accessories flyer | 1.148 | design
-
 ay-s0.jpg | Ayiko | Hiring post for the Ayiko beta team | 1.250 | design
 ay-s1.jpg | Ayiko | Beta team hiring post, team edition | 1.250 | design
 ay-s2.jpg | Ayiko | Beta team hiring post, portrait edition | 1.250 | design
 ay-s3.jpg | Ayiko | Ayiko Store platform services | 1.250 | design
 ay-s4.jpg | Ayiko | Delivery agent recruitment flyer | 1.250 | design
+
+cc-masters.jpg | CARL-C | Master's in Education in Canada flyer | 1.250 | design
+cc-abroad.jpg | CARL-C | Travel and study abroad services flyer | 1.250 | design
+cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai | 1.250 | design
+cc-newmonth.jpg | CARL-C | Happy New Month post for December | 1.250 | design
+
+sc-blackfriday.jpg | Signature Closet | Black Friday 40% off flyer | 1.250 | design
+sc-smell.jpg | Signature Closet | Smell expensive, stay effortless | 1.250 | visual
+sc-20off.jpg | Signature Closet | 20% off any fragrance flyer | 1.250 | design
+fl-signature.jpg | Signature Closet | Back to school double offer flyer | 1.250 | design
+sc-fashion.jpg | Signature Closet | Designer fashion and accessories flyer | 1.148 | design
 
 lj-1.jpg | Liyah's Jewelry | Jewellery for every style flyer | 1.250 | design
 lj-2.jpg | Liyah's Jewelry | What we sell flyer | 1.251 | design
@@ -317,43 +317,29 @@ mm-castor.jpg | MarMar Hair Wonder | Black castor oil label | 0.391 | design
 fl-wealth.jpg | Global Cartel | Crypto trading masterclass flyer | 1.136 | design
 lg-gc.jpg | Global Cartel | Wealth Institute logo | 1.000 | design
 
-my-s109.jpg | Drivemufti | This Christmas we're giving back | 1.250 | design
+wk-011.jpg+wk-015.jpg+wk-n0.jpg+wk-n1.jpg+wk-n2.jpg+wk-n3.jpg | Concepts | Warrior King watches campaign (concept) | 1.242 | visual
+cmw-0.jpg+cmw-1.jpg+cmw-2.jpg+cmw-3.jpg+cmw-4.jpg+cmw-5.jpg+cmw-6.jpg+cmw-7.jpg | Concepts | Caveman watches campaign (concept) | 1.241 | visual
 
-my-tul-1.jpg+my-tul-2.jpg+my-tul-3.jpg+my-tul-4.jpg+my-tul-5.jpg+my-tul-6.jpg+my-tul-7.jpg+my-tul-8.jpg+my-tul-9.jpg | Social media carousels | Maison Yusif: Tulaale scent story | 1.000 | design
-my-eoy-1.jpg+my-eoy-2.jpg+my-eoy-3.jpg+my-eoy-4.jpg+my-eoy-5.jpg | Social media carousels | Maison Yusif: End of year sales campaign | 1.250 | design
-ayara-1.jpg+ayara-2.jpg+ayara-3.jpg+ayara-4.jpg+ayara-5.jpg+ayara-6.jpg+ayara-7.jpg+ayara-8.jpg+ayara-9.jpg+ayara-10.jpg+ayara-11.jpg+ayara-12.jpg+ayara-13.jpg+ayara-14.jpg+ayara-15.jpg | Social media carousels | Ayara: Brand story carousel, Tradition Refined | 1.250 | design
-balun-1.jpg+balun-2.jpg+balun-3.jpg+balun-4.jpg+balun-5.jpg+balun-6.jpg+balun-7.jpg+balun-8.jpg+balun-9.jpg+balun-10.jpg+balun-11.jpg+balun-12.jpg+balun-13.jpg+balun-14.jpg | Social media carousels | Balun SPD-01 launch carousel (concept) | 1.250 | design
-fty1-1.jpg+fty1-2.jpg+fty1-3.jpg+fty1-4.jpg+fty1-5.jpg+fty1-6.jpg+fty1-7.jpg+fty1-8.jpg+fty1-9.jpg+fty1-10.jpg | Social media carousels | Free The Youth x Air Jordan 3, carousel one (concept) | 1.250 | design
-fty2-1.jpg+fty2-2.jpg+fty2-3.jpg+fty2-4.jpg+fty2-5.jpg+fty2-6.jpg+fty2-7.jpg+fty2-8.jpg+fty2-9.jpg+fty2-10.jpg+fty2-11.jpg+fty2-12.jpg | Social media carousels | Free The Youth x Air Jordan 3, carousel two (concept) | 1.250 | design
+my-tul-1.jpg+my-tul-2.jpg+my-tul-3.jpg+my-tul-4.jpg+my-tul-5.jpg+my-tul-6.jpg+my-tul-7.jpg+my-tul-8.jpg+my-tul-9.jpg | Social media carousels | Tulaale scent story | 1.000 | design | Maison Yusif:Maison Yusif
+my-eoy-1.jpg+my-eoy-2.jpg+my-eoy-3.jpg+my-eoy-4.jpg+my-eoy-5.jpg | Social media carousels | End of year sales campaign | 1.250 | design | Maison Yusif:Maison Yusif
+ayara-1.jpg+ayara-2.jpg+ayara-3.jpg+ayara-4.jpg+ayara-5.jpg+ayara-6.jpg+ayara-7.jpg+ayara-8.jpg+ayara-9.jpg+ayara-10.jpg+ayara-11.jpg+ayara-12.jpg+ayara-13.jpg+ayara-14.jpg+ayara-15.jpg | Social media carousels | Brand story carousel, Tradition Refined | 1.250 | design | More brands:Ayara
+balun-1.jpg+balun-2.jpg+balun-3.jpg+balun-4.jpg+balun-5.jpg+balun-6.jpg+balun-7.jpg+balun-8.jpg+balun-9.jpg+balun-10.jpg+balun-11.jpg+balun-12.jpg+balun-13.jpg+balun-14.jpg | Social media carousels | Launch carousel | 1.250 | design | Concepts:Balun SPD-01
+fty1-1.jpg+fty1-2.jpg+fty1-3.jpg+fty1-4.jpg+fty1-5.jpg+fty1-6.jpg+fty1-7.jpg+fty1-8.jpg+fty1-9.jpg+fty1-10.jpg | Social media carousels | Carousel one | 1.250 | design | Concepts:Free The Youth x Air Jordan 3
+fty2-1.jpg+fty2-2.jpg+fty2-3.jpg+fty2-4.jpg+fty2-5.jpg+fty2-6.jpg+fty2-7.jpg+fty2-8.jpg+fty2-9.jpg+fty2-10.jpg+fty2-11.jpg+fty2-12.jpg | Social media carousels | Carousel two | 1.250 | design | Concepts:Free The Youth x Air Jordan 3
 
-wk-011.jpg | Concepts | Warrior King watches, watch campaign with a wine-glass moment | 1.242 | visual
-wk-015.jpg | Concepts | Warrior King watches, burgundy dial product shot | 1.242 | visual
-wk-n0.jpg | Concepts | Warrior King watches, green dial | 1.241 | visual
-wk-n1.jpg | Concepts | Warrior King watches, on the wrist | 1.241 | visual
-wk-n2.jpg | Concepts | Warrior King watches, wrist detail | 1.241 | visual
-wk-n3.jpg | Concepts | Warrior King watches, burgundy dial | 1.241 | visual
-cmw-0.jpg | Concepts | Caveman watches, rose gold on the wrist | 1.241 | visual
-cmw-1.jpg | Concepts | Caveman watches, ribbon-wrapped pair | 1.241 | visual
-cmw-2.jpg | Concepts | Caveman watches, Ghana edition pair | 1.241 | visual
-cmw-3.jpg | Concepts | Caveman watches, red Ghana dial | 1.241 | visual
-cmw-4.jpg | Concepts | Caveman watches, blue Ghana dial | 1.241 | visual
-cmw-5.jpg | Concepts | Caveman watches, black steel on blue | 1.241 | visual
-cmw-6.jpg | Concepts | Caveman watches, denim dial | 1.241 | visual
-cmw-7.jpg | Concepts | Caveman watches, crown detail | 1.241 | visual
-
-pk-jeksal.jpg | Other designs | Jeksal Ventures product range flyer | 1.250 | design
-pk-mamti.jpg | Other designs | Mamti granola pack label | 0.667 | design
-lg-bea.jpg | Other designs | Bea Royale logo mockup | 0.664 | design
-lg-ayara1.jpg | Other designs | Ayara brand welcome slide | 1.250 | design
-fl-wss.jpg | Other designs | Women Super Sunday church event flyer | 1.000 | design
-fl-priscilla.jpg | Other designs | Online income coaching flyer | 1.000 | design
-od-movie.jpg | Other designs | Church movie night flyer | 1.250 | design
-od-women.jpg | Other designs | Women Super Sunday programme flyer | 1.000 | design
-od-youthsun.jpg | Other designs | Youth Sunday flyer | 1.000 | design
-od-youth.jpg | Other designs | Final youth service flyer | 1.250 | design
-od-aktive.jpg | Other designs | Premium electronics flyer | 1.261 | design
-od-gloack1.jpg | Other designs | Home appliances store flyer | 1.000 | design
-od-gloack2.jpg | Other designs | Domestic equipment price flyer | 1.250 | design
-od-gloack3.jpg | Other designs | 3D logo mockup | 0.667 | design
-od-december.jpg | Other designs | We made it to December greeting | 1.250 | design
-od-billboard.jpg | Other designs | Billboard mockup | 0.714 | design
+my-s109.jpg | More brands | This Christmas we're giving back | 1.250 | design
+pk-jeksal.jpg | More brands | Jeksal Ventures product range flyer | 1.250 | design
+pk-mamti.jpg | More brands | Mamti granola pack label | 0.667 | design
+lg-bea.jpg | More brands | Bea Royale logo mockup | 0.664 | design
+fl-wss.jpg | More brands | Women Super Sunday church event flyer | 1.000 | design
+fl-priscilla.jpg | More brands | Online income coaching flyer | 1.000 | design
+od-movie.jpg | More brands | Church movie night flyer | 1.250 | design
+od-women.jpg | More brands | Women Super Sunday programme flyer | 1.000 | design
+od-youthsun.jpg | More brands | Youth Sunday flyer | 1.000 | design
+od-youth.jpg | More brands | Final youth service flyer | 1.250 | design
+od-aktive.jpg | More brands | Premium electronics flyer | 1.261 | design
+od-gloack1.jpg | More brands | Home appliances store flyer | 1.000 | design
+od-gloack2.jpg | More brands | Domestic equipment price flyer | 1.250 | design
+od-gloack3.jpg | More brands | 3D logo mockup | 0.667 | design
+od-december.jpg | More brands | We made it to December greeting | 1.250 | design
+od-billboard.jpg | More brands | Billboard mockup | 0.714 | design
