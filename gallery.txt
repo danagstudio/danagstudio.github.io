@@ -1,71 +1,67 @@
 # DANAG STUDIO portfolio list
 #
-# One line per image:   file name, category
-# The order here is the order on the site (left to right, top to bottom).
-#
-# Categories: product, flyers, fashion, packaging
-# The file name must match the file in the img folder exactly,
-# including capital letters and the ending (.jpg or .png).
+# One line per image:   file name | client | one-line description
+# Works show grouped by client, in the order written here.
+# The file name must match the file in the img folder exactly.
 # Lines starting with # are notes and are ignored.
 
+my-columbus.jpg | Maison Yusif | The Beast launch flyer, Columbus edition
+my-beast-nj.jpg | Maison Yusif | The Beast launch flyer, New Jersey edition
+my-066.jpg | Maison Yusif | Model campaign shot with the crowned bottle
+my-apex.jpg | Maison Yusif | The Apex, floating under a spotlight
+my-wood.jpg | Maison Yusif | Crowned bottle on a wooden plinth
+my-sand.jpg | Maison Yusif | Bad Influence bottles on warm stone
+my-specials-img.jpg | Maison Yusif | Three signature scents under one light
+my-exclyusif.jpg | Maison Yusif | Exclyusif product launch flyer
+my-dallas.jpg | Maison Yusif | Dallas Fragrance Experience exhibitor flyer
+my-fragcon.jpg | Maison Yusif | FragCon Houston exhibitor flyer
+my-paris.jpg | Maison Yusif | Paris Perfume Week exhibitor flyer
+my-tamale.jpg | Maison Yusif | Tamale store opening announcement
+my-100k.jpg | Maison Yusif | 100K followers thank-you post
+my-xmas.jpg | Maison Yusif | End of year Christmas sale flyer
 
-# PRODUCT VISUALS
-ss-084.jpg, product
-my-066.jpg, product
-ss-076.jpg, product
-wk-011.jpg, product
-ss-080.jpg, product
-my-apex.jpg, product
-my-wood.jpg, product
-ss-086.jpg, product
-my-sand.jpg, product
-wk-015.jpg, product
-ss-178.jpg, product
-my-specials-img.jpg, product
+ss-084.jpg | Scents & Spice | Tailored model holding the signature bottle
+ss-076.jpg | Scents & Spice | Signature bottle in golden sand light
+ss-080.jpg | Scents & Spice | Enchantress beauty close-up
+ss-086.jpg | Scents & Spice | Editorial portrait in a red coat
+ss-178.jpg | Scents & Spice | Soft beauty shot with the bottle
+fl-ss-open.jpg | Scents & Spice | Kumasi store opening announcement
+ss-blackfriday.jpg | Scents & Spice | Black Friday sale flyer
+ss-restock.jpg | Scents & Spice | Back in stock flyer for customer favourites
+ss-school.jpg | Scents & Spice | Back to school discount flyer
+ss-student.jpg | Scents & Spice | Back to school campaign for students
+fl-persian.jpg | Scents & Spice | Deal of the week flyer
 
-# FLYERS & CAMPAIGNS
-my-columbus.jpg, flyers
-cc-masters.jpg, flyers
-ay-delivery.jpg, flyers
-ss-blackfriday.jpg, flyers
-cc-newmonth.jpg, flyers
-ay-missayiko.jpg, flyers
-ss-school.jpg, flyers
-cc-abroad.jpg, flyers
-cc-cleaners.jpg, flyers
-my-beast-nj.jpg, flyers
-my-dallas.jpg, flyers
-my-xmas.jpg, flyers
-my-exclyusif.jpg, flyers
-my-100k.jpg, flyers
-my-tamale.jpg, flyers
-my-fragcon.jpg, flyers
-my-paris.jpg, flyers
-fl-ss-open.jpg, flyers
-ss-restock.jpg, flyers
-ss-student.jpg, flyers
-fl-persian.jpg, flyers
-fl-signature.jpg, flyers
-fl-wss.jpg, flyers
-fl-priscilla.jpg, flyers
-fl-wealth.jpg, flyers
+cc-masters.jpg | CARL-C | Master's in Education in Canada flyer
+cc-abroad.jpg | CARL-C | Travel and study abroad services flyer
+cc-cleaners.jpg | CARL-C | Recruitment flyer for cleaners in Dubai
+cc-newmonth.jpg | CARL-C | Happy New Month post for December
 
-# FASHION
-af-portrait.jpg, fashion
-af-fullshot.jpg, fashion
-tf-gmg-red.jpg, fashion
-tf-barrel-front.jpg, fashion
-tf-faces-portrait.jpg, fashion
-tf-wig-navy.jpg, fashion
-tf-castle.jpg, fashion
-tf-arch.jpg, fashion
+tf-gmg-red.jpg | Treadfix | Campaign look at Independence Arch
+tf-arch.jpg | Treadfix | Kente pocket shirt at Black Star Gate
+tf-barrel-front.jpg | Treadfix | Denim set at the Nkrumah Memorial Park
+tf-faces-portrait.jpg | Treadfix | Face print shirt by the castle walls
+tf-castle.jpg | Treadfix | Face print shirt, close portrait
+tf-wig-navy.jpg | Treadfix | Striped two-piece product shot
 
-# PACKAGING & LOGOS
-pk-jeksal.jpg, packaging
-pk-mamti.jpg, packaging
-pk-marmar-shampoo.jpg, packaging
-pk-tombrown.jpg, packaging
-lg-bea.jpg, packaging
-lg-gc.jpg, packaging
-lg-marmar.jpg, packaging
-lg-ayara1.jpg, packaging
+ay-delivery.jpg | Ayiko | Delivery agent recruitment flyer
+ay-missayiko.jpg | Ayiko | Miss Ayiko brand ambassador search
+
+fl-signature.jpg | Signature Closet | Back to school double offer flyer
+
+lg-marmar.jpg | MarMar Hair Wonder | Brand logo
+pk-marmar-shampoo.jpg | MarMar Hair Wonder | Natural shampoo label
+
+fl-wealth.jpg | Global Cartel | Crypto trading masterclass flyer
+lg-gc.jpg | Global Cartel | Wealth Institute logo
+
+wk-011.jpg | Warrior King (Concept) | Watch campaign with a wine-glass moment
+wk-015.jpg | Warrior King (Concept) | Burgundy dial product shot
+
+pk-jeksal.jpg | More brands | Jeksal Ventures product range flyer
+pk-mamti.jpg | More brands | Mamti granola pack label
+pk-tombrown.jpg | More brands | Tom Brown pack label
+lg-bea.jpg | More brands | Bea Royale logo mockup
+lg-ayara1.jpg | More brands | Ayara brand welcome slide
+fl-wss.jpg | More brands | Women Super Sunday church event flyer
+fl-priscilla.jpg | More brands | Online income coaching flyer

@@ -102,6 +102,13 @@ section:not(.n) h2,section:not(.n) h2 small{color:#fff}
 .btn.o{color:#fff}
 .grain{mix-blend-mode:screen;opacity:.05}
 footer{background:#010B18}
+.grp{margin-top:56px}.grp:first-child{margin-top:36px}
+.grp h3{font:800 26px Montserrat;letter-spacing:.02em;margin:0;display:flex;align-items:baseline;gap:12px;color:#fff}
+.grp h3 span{font:600 14px Montserrat;color:var(--gold);letter-spacing:.08em}
+.grp .gal{margin-top:20px}
+.gal figure{margin:0}
+.gal figcaption{font:500 14px/1.4 Montserrat;color:rgba(255,255,255,.72);margin-top:10px}
+@media(max-width:640px){.gal figcaption{font-size:12px}.grp h3{font-size:20px}}
 </style></head><body>
 <div class="grain"></div>
 <nav id="nav"><div class="wrap"><a href="#top"><img src="img/logo-navy.svg" alt="DANAG STUDIO"></a>
@@ -135,8 +142,8 @@ footer{background:#010B18}
 </div></div></section>
 
 <section id="work"><div class="wrap"><div class="kick">Selected work · 2025 to 2026</div><h2><small>Work that</small>SPEAKS<i class="dot"></i></h2>
-<div class="tabs" id="tabs"><button class="on" data-c="all">ALL</button><button data-c="product">PRODUCT VISUALS</button><button data-c="flyers">FLYERS &amp; CAMPAIGNS</button><button data-c="fashion">FASHION</button><button data-c="packaging">PACKAGING &amp; LOGOS</button></div>
-<div class="gal" id="gal"></div></div></section>
+<div class="tabs" id="tabs"><button class="on" data-c="all">ALL</button></div>
+<div id="gal"></div></div></section>
 
 <section class="n" id="websites"><div class="wrap"><div class="kick">New to the studio</div><h2><small>Website</small>DESIGN<i class="dot"></i></h2>
 <div class="sites">
@@ -159,8 +166,11 @@ footer{background:#010B18}
 <div id="lb"><img alt=""></div>
 <script>
 let W=[];const gal=document.getElementById('gal');
-function show(c){gal.innerHTML=W.filter(w=>c==='all'||w[1]===c).map(w=>`<img loading="lazy" src="img/${w[0]}" alt="DANAG STUDIO work" onload="if(this.naturalWidth/this.naturalHeight>.9)this.classList.add('fit')" onerror="this.remove()">`).join('')}
-fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{W=t.split('\n').map(l=>l.trim()).filter(l=>l&&l[0]!=='#').map(l=>{const p=l.split(',').map(x=>x.trim());return[p[0],(p[1]||'').toLowerCase()]});show('all')});
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let C=[];
+function show(c){gal.innerHTML=C.filter(n=>c==='all'||n===c).map(n=>{const ws=W.filter(w=>w[1]===n);return`<div class="grp"><h3>${esc(n)}<span>${ws.length} ${ws.length===1?'WORK':'WORKS'}</span></h3><div class="gal">${ws.map(w=>`<figure><img loading="lazy" src="img/${esc(w[0])}" alt="${esc(w[2])}" onload="if(this.naturalWidth/this.naturalHeight>1.25)this.classList.add('fit')" onerror="this.parentNode.remove()"><figcaption>${esc(w[2])}</figcaption></figure>`).join('')}</div></div>`}).join('')}
+fetch('gallery.txt',{cache:'no-cache'}).then(r=>r.text()).then(t=>{W=t.split('\n').map(l=>l.trim()).filter(l=>l&&l[0]!=='#').map(l=>l.split('|').map(x=>x.trim())).filter(p=>p.length>=3);C=[...new Set(W.map(w=>w[1]))];
+const tb=document.getElementById('tabs');C.forEach(n=>{const b=document.createElement('button');b.dataset.c=n;b.textContent=n.toUpperCase();tb.appendChild(b)});show('all')});
 document.getElementById('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));show(b.dataset.c)};
 const lb=document.getElementById('lb');gal.onclick=e=>{if(e.target.tagName==='IMG'){lb.querySelector('img').src=e.target.src;lb.classList.add('on')}};lb.onclick=()=>lb.classList.remove('on');
 const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40));
